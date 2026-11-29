@@ -1,5 +1,5 @@
 {
-"_date": "2026-11-28",
+"_date": "2026-11-29",
 "_fired_names": [
 "Coking Coal",
 "Computer Hardware",
@@ -11,49 +11,49 @@
 "Uranium"
 ],
 "Silver": {
-"consecutive_days": 3,
+"consecutive_days": 4,
 "first_fired": "2026-11-26",
 "last_avg_pct": 10.8,
 "ever_fired": true
 },
 "Gold": {
-"consecutive_days": 3,
+"consecutive_days": 4,
 "first_fired": "2026-11-26",
 "last_avg_pct": 7.18,
 "ever_fired": true
 },
 "Other Precious Metals & Mining": {
-"consecutive_days": 3,
+"consecutive_days": 4,
 "first_fired": "2026-11-26",
 "last_avg_pct": 6.39,
 "ever_fired": true
 },
 "Uranium": {
-"consecutive_days": 1,
+"consecutive_days": 2,
 "first_fired": "2026-11-28",
 "last_avg_pct": 6.07,
 "ever_fired": true
 },
 "Other Industrial Metals & Mining": {
-"consecutive_days": 1,
+"consecutive_days": 2,
 "first_fired": "2026-11-28",
 "last_avg_pct": 5.57,
 "ever_fired": true
 },
 "Semiconductors": {
-"consecutive_days": 1,
+"consecutive_days": 2,
 "first_fired": "2026-11-28",
 "last_avg_pct": 5.38,
 "ever_fired": true
 },
 "Computer Hardware": {
-"consecutive_days": 1,
+"consecutive_days": 2,
 "first_fired": "2026-11-28",
 "last_avg_pct": 5.25,
 "ever_fired": true
 },
 "Coking Coal": {
-"consecutive_days": 3,
+"consecutive_days": 4,
 "first_fired": "2026-11-26",
 "last_avg_pct": 5.22,
 "ever_fired": true
