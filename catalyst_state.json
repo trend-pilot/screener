@@ -1,61 +1,103 @@
 {
-"_date": "2026-12-01",
+"_date": "2026-12-02",
 "_fired_names": [
-"Communication Equipment",
-"Computer Hardware",
+"Coking Coal",
+"Consulting Services",
 "Diagnostics & Research",
-"Electrical Equipment & Parts",
-"Electronic Components",
-"Semiconductor Equipment & Materials",
-"Semiconductors",
-"Travel Services"
+"Drug Manufacturers - Specialty & Generic",
+"Household & Personal Products",
+"Other Industrial Metals & Mining",
+"Tobacco",
+"Utilities - Renewable"
 ],
-"Semiconductor Equipment & Materials": {
+"Coking Coal": {
 "consecutive_days": 1,
+"first_fired": "2026-12-02",
+"last_avg_pct": 4.93,
+"ever_fired": true
+},
+"Other Industrial Metals & Mining": {
+"consecutive_days": 1,
+"first_fired": "2026-12-02",
+"last_avg_pct": 3.29,
+"ever_fired": true
+},
+"Diagnostics & Research": {
+"consecutive_days": 2,
+"first_fired": "2026-12-01",
+"last_avg_pct": 3.22,
+"ever_fired": true
+},
+"Utilities - Renewable": {
+"consecutive_days": 1,
+"first_fired": "2026-12-02",
+"last_avg_pct": 3.11,
+"ever_fired": true
+},
+"Drug Manufacturers - Specialty & Generic": {
+"consecutive_days": 1,
+"first_fired": "2026-12-02",
+"last_avg_pct": 2.46,
+"ever_fired": true
+},
+"Tobacco": {
+"consecutive_days": 1,
+"first_fired": "2026-12-02",
+"last_avg_pct": 2.34,
+"ever_fired": true
+},
+"Household & Personal Products": {
+"consecutive_days": 1,
+"first_fired": "2026-12-02",
+"last_avg_pct": 2.26,
+"ever_fired": true
+},
+"Consulting Services": {
+"consecutive_days": 1,
+"first_fired": "2026-12-02",
+"last_avg_pct": 2.1,
+"ever_fired": true
+},
+"Semiconductor Equipment & Materials": {
+"consecutive_days": 0,
 "first_fired": "2026-12-01",
 "last_avg_pct": 4.0,
 "ever_fired": true
 },
 "Electrical Equipment & Parts": {
-"consecutive_days": 1,
+"consecutive_days": 0,
 "first_fired": "2026-12-01",
 "last_avg_pct": 3.91,
 "ever_fired": true
 },
 "Semiconductors": {
-"consecutive_days": 4,
+"consecutive_days": 0,
 "first_fired": "2026-11-28",
 "last_avg_pct": 3.51,
 "ever_fired": true
 },
 "Communication Equipment": {
-"consecutive_days": 1,
+"consecutive_days": 0,
 "first_fired": "2026-12-01",
 "last_avg_pct": 3.43,
 "ever_fired": true
 },
 "Travel Services": {
-"consecutive_days": 1,
+"consecutive_days": 0,
 "first_fired": "2026-12-01",
 "last_avg_pct": 3.17,
 "ever_fired": true
 },
 "Electronic Components": {
-"consecutive_days": 1,
+"consecutive_days": 0,
 "first_fired": "2026-12-01",
 "last_avg_pct": 3.07,
 "ever_fired": true
 },
 "Computer Hardware": {
-"consecutive_days": 4,
+"consecutive_days": 0,
 "first_fired": "2026-11-28",
 "last_avg_pct": 3.04,
-"ever_fired": true
-},
-"Diagnostics & Research": {
-"consecutive_days": 1,
-"first_fired": "2026-12-01",
-"last_avg_pct": 2.94,
 "ever_fired": true
 },
 "Silver": {
@@ -80,18 +122,6 @@
 "consecutive_days": 0,
 "first_fired": "2026-11-28",
 "last_avg_pct": 6.07,
-"ever_fired": true
-},
-"Other Industrial Metals & Mining": {
-"consecutive_days": 0,
-"first_fired": "2026-11-28",
-"last_avg_pct": 5.57,
-"ever_fired": true
-},
-"Coking Coal": {
-"consecutive_days": 0,
-"first_fired": "2026-11-26",
-"last_avg_pct": 5.22,
 "ever_fired": true
 },
 "Solar": {
@@ -314,12 +344,6 @@
 "consecutive_days": 0,
 "first_fired": "2026-11-14",
 "last_avg_pct": 10.05,
-"ever_fired": true
-},
-"Consulting Services": {
-"consecutive_days": 0,
-"first_fired": "2026-11-15",
-"last_avg_pct": 4.35,
 "ever_fired": true
 },
 "Credit Services": {
@@ -580,12 +604,6 @@
 "last_avg_pct": 1.05,
 "ever_fired": true
 },
-"Tobacco": {
-"consecutive_days": 0,
-"first_fired": "2026-10-18",
-"last_avg_pct": 2.46,
-"ever_fired": true
-},
 "Beverages - Wineries & Distilleries": {
 "consecutive_days": 0,
 "first_fired": "2026-10-17",
@@ -616,12 +634,6 @@
 "last_avg_pct": 3.3,
 "ever_fired": true
 },
-"Household & Personal Products": {
-"consecutive_days": 0,
-"first_fired": "2026-10-15",
-"last_avg_pct": 1.0,
-"ever_fired": true
-},
 "Real Estate - Diversified": {
 "consecutive_days": 0,
 "first_fired": "2026-10-13",
@@ -640,12 +652,6 @@
 "last_avg_pct": 2.57,
 "ever_fired": true
 },
-"Drug Manufacturers - Specialty & Generic": {
-"consecutive_days": 0,
-"first_fired": "2026-10-10",
-"last_avg_pct": 3.21,
-"ever_fired": true
-},
 "Personal Services": {
 "consecutive_days": 0,
 "first_fired": "2026-10-08",
@@ -656,12 +662,6 @@
 "consecutive_days": 0,
 "first_fired": "2026-10-08",
 "last_avg_pct": 1.0,
-"ever_fired": true
-},
-"Utilities - Renewable": {
-"consecutive_days": 0,
-"first_fired": "2026-10-07",
-"last_avg_pct": 2.02,
 "ever_fired": true
 },
 "Farm & Heavy Construction Machinery": {
