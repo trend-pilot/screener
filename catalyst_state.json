@@ -1,5 +1,5 @@
 {
-"_date": "2026-12-03",
+"_date": "2026-12-04",
 "_fired_names": [
 "Business Equipment & Supplies",
 "Communication Equipment",
@@ -11,49 +11,49 @@
 "Silver"
 ],
 "Gambling": {
-"consecutive_days": 1,
+"consecutive_days": 2,
 "first_fired": "2026-12-03",
 "last_avg_pct": 5.24,
 "ever_fired": true
 },
 "Semiconductor Equipment & Materials": {
-"consecutive_days": 1,
+"consecutive_days": 2,
 "first_fired": "2026-12-03",
 "last_avg_pct": 4.24,
 "ever_fired": true
 },
-"Computer Hardware": {
-"consecutive_days": 1,
+"Semiconductors": {
+"consecutive_days": 2,
 "first_fired": "2026-12-03",
 "last_avg_pct": 4.16,
 "ever_fired": true
 },
-"Semiconductors": {
-"consecutive_days": 1,
+"Computer Hardware": {
+"consecutive_days": 2,
 "first_fired": "2026-12-03",
-"last_avg_pct": 4.15,
+"last_avg_pct": 3.66,
 "ever_fired": true
 },
 "Communication Equipment": {
-"consecutive_days": 1,
+"consecutive_days": 2,
 "first_fired": "2026-12-03",
 "last_avg_pct": 2.75,
 "ever_fired": true
 },
 "Gold": {
-"consecutive_days": 1,
+"consecutive_days": 2,
 "first_fired": "2026-12-03",
-"last_avg_pct": 2.74,
+"last_avg_pct": 2.75,
 "ever_fired": true
 },
 "Business Equipment & Supplies": {
-"consecutive_days": 1,
+"consecutive_days": 2,
 "first_fired": "2026-12-03",
 "last_avg_pct": 2.73,
 "ever_fired": true
 },
 "Silver": {
-"consecutive_days": 1,
+"consecutive_days": 2,
 "first_fired": "2026-12-03",
 "last_avg_pct": 2.6,
 "ever_fired": true
