@@ -1,5 +1,5 @@
 {
-"_date": "2026-12-05",
+"_date": "2026-12-06",
 "_fired_names": [
 "Consulting Services",
 "Grocery Stores",
@@ -11,49 +11,49 @@
 "Tobacco"
 ],
 "Medical Care Facilities": {
-"consecutive_days": 1,
+"consecutive_days": 2,
 "first_fired": "2026-12-05",
 "last_avg_pct": 2.97,
 "ever_fired": true
 },
 "Grocery Stores": {
-"consecutive_days": 1,
+"consecutive_days": 2,
 "first_fired": "2026-12-05",
 "last_avg_pct": 2.9,
 "ever_fired": true
 },
 "Consulting Services": {
-"consecutive_days": 1,
+"consecutive_days": 2,
 "first_fired": "2026-12-05",
 "last_avg_pct": 2.75,
 "ever_fired": true
 },
 "Medical Instruments & Supplies": {
-"consecutive_days": 1,
+"consecutive_days": 2,
 "first_fired": "2026-12-05",
 "last_avg_pct": 2.22,
 "ever_fired": true
 },
 "Tobacco": {
-"consecutive_days": 1,
+"consecutive_days": 2,
 "first_fired": "2026-12-05",
 "last_avg_pct": 2.22,
 "ever_fired": true
 },
 "Mortgage Finance": {
-"consecutive_days": 1,
+"consecutive_days": 2,
 "first_fired": "2026-12-05",
 "last_avg_pct": 1.9,
 "ever_fired": true
 },
 "Recreational Vehicles": {
-"consecutive_days": 1,
+"consecutive_days": 2,
 "first_fired": "2026-12-05",
 "last_avg_pct": 1.83,
 "ever_fired": true
 },
 "REIT - Specialty": {
-"consecutive_days": 1,
+"consecutive_days": 2,
 "first_fired": "2026-12-05",
 "last_avg_pct": 1.76,
 "ever_fired": true
