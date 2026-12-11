@@ -1,59 +1,86 @@
 {
-"_date": "2026-12-10",
+"_date": "2026-12-11",
 "_fired_names": [
-"Airlines",
-"Coking Coal",
-"Other Industrial Metals & Mining",
-"Other Precious Metals & Mining",
-"Residential Construction",
-"Semiconductors",
-"Silver",
-"Thermal Coal"
+"Biotechnology",
+"Broadcasting",
+"Communication Equipment",
+"Conglomerates",
+"Drug Manufacturers - Specialty & Generic"
 ],
-"Coking Coal": {
+"Broadcasting": {
 "consecutive_days": 1,
+"first_fired": "2026-12-11",
+"last_avg_pct": 2.3,
+"ever_fired": true
+},
+"Conglomerates": {
+"consecutive_days": 1,
+"first_fired": "2026-12-11",
+"last_avg_pct": -0.79,
+"ever_fired": true
+},
+"Biotechnology": {
+"consecutive_days": 1,
+"first_fired": "2026-12-11",
+"last_avg_pct": -2.59,
+"ever_fired": true
+},
+"Drug Manufacturers - Specialty & Generic": {
+"consecutive_days": 1,
+"first_fired": "2026-12-11",
+"last_avg_pct": -2.72,
+"ever_fired": true
+},
+"Communication Equipment": {
+"consecutive_days": 1,
+"first_fired": "2026-12-11",
+"last_avg_pct": -3.66,
+"ever_fired": true
+},
+"Coking Coal": {
+"consecutive_days": 0,
 "first_fired": "2026-12-10",
 "last_avg_pct": 4.5,
 "ever_fired": true
 },
 "Airlines": {
-"consecutive_days": 1,
+"consecutive_days": 0,
 "first_fired": "2026-12-10",
 "last_avg_pct": 4.12,
 "ever_fired": true
 },
 "Thermal Coal": {
-"consecutive_days": 1,
+"consecutive_days": 0,
 "first_fired": "2026-12-10",
 "last_avg_pct": 3.9,
 "ever_fired": true
 },
 "Other Precious Metals & Mining": {
-"consecutive_days": 1,
+"consecutive_days": 0,
 "first_fired": "2026-12-10",
 "last_avg_pct": 3.63,
 "ever_fired": true
 },
 "Residential Construction": {
-"consecutive_days": 1,
+"consecutive_days": 0,
 "first_fired": "2026-12-10",
 "last_avg_pct": 3.58,
 "ever_fired": true
 },
 "Semiconductors": {
-"consecutive_days": 1,
+"consecutive_days": 0,
 "first_fired": "2026-12-10",
 "last_avg_pct": 3.52,
 "ever_fired": true
 },
 "Other Industrial Metals & Mining": {
-"consecutive_days": 1,
+"consecutive_days": 0,
 "first_fired": "2026-12-10",
 "last_avg_pct": 3.4,
 "ever_fired": true
 },
 "Silver": {
-"consecutive_days": 1,
+"consecutive_days": 0,
 "first_fired": "2026-12-10",
 "last_avg_pct": 3.4,
 "ever_fired": true
@@ -104,12 +131,6 @@
 "consecutive_days": 0,
 "first_fired": "2026-12-09",
 "last_avg_pct": 1.67,
-"ever_fired": true
-},
-"Broadcasting": {
-"consecutive_days": 0,
-"first_fired": "2026-12-08",
-"last_avg_pct": 1.95,
 "ever_fired": true
 },
 "Telecom Services": {
@@ -196,12 +217,6 @@
 "last_avg_pct": 3.66,
 "ever_fired": true
 },
-"Communication Equipment": {
-"consecutive_days": 0,
-"first_fired": "2026-12-03",
-"last_avg_pct": 2.75,
-"ever_fired": true
-},
 "Gold": {
 "consecutive_days": 0,
 "first_fired": "2026-12-03",
@@ -224,12 +239,6 @@
 "consecutive_days": 0,
 "first_fired": "2026-12-02",
 "last_avg_pct": 3.11,
-"ever_fired": true
-},
-"Drug Manufacturers - Specialty & Generic": {
-"consecutive_days": 0,
-"first_fired": "2026-12-02",
-"last_avg_pct": 2.46,
 "ever_fired": true
 },
 "Household & Personal Products": {
@@ -278,12 +287,6 @@
 "consecutive_days": 0,
 "first_fired": "2026-11-25",
 "last_avg_pct": 7.33,
-"ever_fired": true
-},
-"Biotechnology": {
-"consecutive_days": 0,
-"first_fired": "2026-11-25",
-"last_avg_pct": 6.72,
 "ever_fired": true
 },
 "Drug Manufacturers - General": {
@@ -602,12 +605,6 @@
 "consecutive_days": 0,
 "first_fired": "2026-10-24",
 "last_avg_pct": 1.1,
-"ever_fired": true
-},
-"Conglomerates": {
-"consecutive_days": 0,
-"first_fired": "2026-10-23",
-"last_avg_pct": 2.45,
 "ever_fired": true
 },
 "REIT - Retail": {
