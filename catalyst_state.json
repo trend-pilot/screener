@@ -1,38 +1,89 @@
 {
-"_date": "2026-12-11",
+"_date": "2026-12-12",
 "_fired_names": [
-"Biotechnology",
-"Broadcasting",
-"Communication Equipment",
-"Conglomerates",
-"Drug Manufacturers - Specialty & Generic"
+"Airlines",
+"Auto Manufacturers",
+"Business Equipment & Supplies",
+"Electronic Gaming & Multimedia",
+"Mortgage Finance",
+"Semiconductor Equipment & Materials",
+"Semiconductors",
+"Travel Services"
 ],
-"Broadcasting": {
+"Airlines": {
 "consecutive_days": 1,
+"first_fired": "2026-12-12",
+"last_avg_pct": 8.43,
+"ever_fired": true
+},
+"Mortgage Finance": {
+"consecutive_days": 1,
+"first_fired": "2026-12-12",
+"last_avg_pct": 4.17,
+"ever_fired": true
+},
+"Semiconductor Equipment & Materials": {
+"consecutive_days": 1,
+"first_fired": "2026-12-12",
+"last_avg_pct": 3.47,
+"ever_fired": true
+},
+"Auto Manufacturers": {
+"consecutive_days": 1,
+"first_fired": "2026-12-12",
+"last_avg_pct": 3.44,
+"ever_fired": true
+},
+"Travel Services": {
+"consecutive_days": 1,
+"first_fired": "2026-12-12",
+"last_avg_pct": 3.3,
+"ever_fired": true
+},
+"Electronic Gaming & Multimedia": {
+"consecutive_days": 1,
+"first_fired": "2026-12-12",
+"last_avg_pct": 3.18,
+"ever_fired": true
+},
+"Semiconductors": {
+"consecutive_days": 1,
+"first_fired": "2026-12-12",
+"last_avg_pct": 2.84,
+"ever_fired": true
+},
+"Business Equipment & Supplies": {
+"consecutive_days": 1,
+"first_fired": "2026-12-12",
+"last_avg_pct": 2.8,
+"ever_fired": true
+},
+"Broadcasting": {
+"consecutive_days": 0,
 "first_fired": "2026-12-11",
 "last_avg_pct": 2.3,
 "ever_fired": true
 },
 "Conglomerates": {
-"consecutive_days": 1,
+"consecutive_days": 0,
 "first_fired": "2026-12-11",
 "last_avg_pct": -0.79,
 "ever_fired": true
 },
 "Biotechnology": {
-"consecutive_days": 1,
+"consecutive_days": 0,
 "first_fired": "2026-12-11",
 "last_avg_pct": -2.59,
 "ever_fired": true
 },
 "Drug Manufacturers - Specialty & Generic": {
-"consecutive_days": 1,
+"consecutive_days": 0,
 "first_fired": "2026-12-11",
 "last_avg_pct": -2.72,
 "ever_fired": true
 },
 "Communication Equipment": {
-"consecutive_days": 1,
+"consecutive_days": 0,
 "first_fired": "2026-12-11",
 "last_avg_pct": -3.66,
 "ever_fired": true
@@ -41,12 +92,6 @@
 "consecutive_days": 0,
 "first_fired": "2026-12-10",
 "last_avg_pct": 4.5,
-"ever_fired": true
-},
-"Airlines": {
-"consecutive_days": 0,
-"first_fired": "2026-12-10",
-"last_avg_pct": 4.12,
 "ever_fired": true
 },
 "Thermal Coal": {
@@ -65,12 +110,6 @@
 "consecutive_days": 0,
 "first_fired": "2026-12-10",
 "last_avg_pct": 3.58,
-"ever_fired": true
-},
-"Semiconductors": {
-"consecutive_days": 0,
-"first_fired": "2026-12-10",
-"last_avg_pct": 3.52,
 "ever_fired": true
 },
 "Other Industrial Metals & Mining": {
@@ -107,12 +146,6 @@
 "consecutive_days": 0,
 "first_fired": "2026-12-09",
 "last_avg_pct": 2.46,
-"ever_fired": true
-},
-"Electronic Gaming & Multimedia": {
-"consecutive_days": 0,
-"first_fired": "2026-12-08",
-"last_avg_pct": 2.3,
 "ever_fired": true
 },
 "Education & Training Services": {
@@ -181,12 +214,6 @@
 "last_avg_pct": 2.22,
 "ever_fired": true
 },
-"Mortgage Finance": {
-"consecutive_days": 0,
-"first_fired": "2026-12-05",
-"last_avg_pct": 1.9,
-"ever_fired": true
-},
 "Recreational Vehicles": {
 "consecutive_days": 0,
 "first_fired": "2026-12-05",
@@ -205,12 +232,6 @@
 "last_avg_pct": 5.24,
 "ever_fired": true
 },
-"Semiconductor Equipment & Materials": {
-"consecutive_days": 0,
-"first_fired": "2026-12-03",
-"last_avg_pct": 4.24,
-"ever_fired": true
-},
 "Computer Hardware": {
 "consecutive_days": 0,
 "first_fired": "2026-12-03",
@@ -221,12 +242,6 @@
 "consecutive_days": 0,
 "first_fired": "2026-12-03",
 "last_avg_pct": 2.75,
-"ever_fired": true
-},
-"Business Equipment & Supplies": {
-"consecutive_days": 0,
-"first_fired": "2026-12-03",
-"last_avg_pct": 2.73,
 "ever_fired": true
 },
 "Diagnostics & Research": {
@@ -251,12 +266,6 @@
 "consecutive_days": 0,
 "first_fired": "2026-12-01",
 "last_avg_pct": 3.91,
-"ever_fired": true
-},
-"Travel Services": {
-"consecutive_days": 0,
-"first_fired": "2026-12-01",
-"last_avg_pct": 3.17,
 "ever_fired": true
 },
 "Electronic Components": {
@@ -509,12 +518,6 @@
 "consecutive_days": 0,
 "first_fired": "2026-11-07",
 "last_avg_pct": 4.63,
-"ever_fired": true
-},
-"Auto Manufacturers": {
-"consecutive_days": 0,
-"first_fired": "2026-11-06",
-"last_avg_pct": 3.45,
 "ever_fired": true
 },
 "Real Estate - Development": {

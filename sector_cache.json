@@ -123,7 +123,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:20"
+    "fetched_at": "2026-12-12T12:07:51"
   },
   "GENVR": {
     "sector": "",
@@ -141,7 +141,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:58"
+    "fetched_at": "2026-12-12T12:07:14"
   },
   "NAMSW": {
     "sector": "",
@@ -255,7 +255,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:59"
+    "fetched_at": "2026-12-12T12:08:14"
   },
   "OYSER": {
     "sector": "",
@@ -327,7 +327,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:21"
+    "fetched_at": "2026-12-12T12:07:09"
   },
   "MVST": {
     "sector": "Consumer Cyclical",
@@ -339,7 +339,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:02"
+    "fetched_at": "2026-12-12T12:07:03"
   },
   "CRVS": {
     "sector": "Healthcare",
@@ -357,7 +357,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:16"
+    "fetched_at": "2026-12-12T12:07:10"
   },
   "AACBU": {
     "sector": "Financial Services",
@@ -555,13 +555,13 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:43"
+    "fetched_at": "2026-12-12T12:07:40"
   },
   "VTV": {
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:53"
+    "fetched_at": "2026-12-12T12:07:57"
   },
   "ABVX": {
     "sector": "Healthcare",
@@ -597,13 +597,13 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:13"
+    "fetched_at": "2026-12-12T12:07:43"
   },
   "BOTZ": {
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:37"
+    "fetched_at": "2026-12-12T12:07:04"
   },
   "DVLT": {
     "sector": "Technology",
@@ -633,13 +633,13 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:46"
+    "fetched_at": "2026-12-12T12:08:12"
   },
   "ACWX": {
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:42"
+    "fetched_at": "2026-12-12T12:07:30"
   },
   "TECX": {
     "sector": "Healthcare",
@@ -951,7 +951,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:19"
+    "fetched_at": "2026-12-12T12:07:16"
   },
   "EWBC": {
     "sector": "Financial Services",
@@ -1023,7 +1023,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:00"
+    "fetched_at": "2026-12-12T12:08:03"
   },
   "GEN": {
     "sector": "Technology",
@@ -1220,14 +1220,14 @@
   "FISV": {
     "sector": "",
     "industry": "",
-    "marketCap": 25953286144,
-    "fetched_at": "2026-12-11T11:35:46"
+    "marketCap": 25889441792,
+    "fetched_at": "2026-12-12T12:07:50"
   },
   "XLE": {
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:49"
+    "fetched_at": "2026-12-12T12:08:14"
   },
   "NCNO": {
     "sector": "Technology",
@@ -1269,7 +1269,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:43"
+    "fetched_at": "2026-12-12T12:07:03"
   },
   "ZD": {
     "sector": "Communication Services",
@@ -1629,7 +1629,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:52"
+    "fetched_at": "2026-12-12T12:07:31"
   },
   "OUST": {
     "sector": "Technology",
@@ -1785,7 +1785,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:54"
+    "fetched_at": "2026-12-12T12:08:05"
   },
   "NVMI": {
     "sector": "Technology",
@@ -1827,7 +1827,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:07"
+    "fetched_at": "2026-12-12T12:07:06"
   },
   "NEXT": {
     "sector": "Energy",
@@ -1857,7 +1857,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:19"
+    "fetched_at": "2026-12-12T12:07:01"
   },
   "AMAL": {
     "sector": "Financial Services",
@@ -1959,7 +1959,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:40"
+    "fetched_at": "2026-12-12T12:07:38"
   },
   "VACHU": {
     "sector": "Financial Services",
@@ -2025,7 +2025,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:07"
+    "fetched_at": "2026-12-12T12:08:00"
   },
   "AAPG": {
     "sector": "Healthcare",
@@ -2187,7 +2187,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:10"
+    "fetched_at": "2026-12-12T12:07:58"
   },
   "VSTM": {
     "sector": "Healthcare",
@@ -2577,7 +2577,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:37"
+    "fetched_at": "2026-12-12T12:07:45"
   },
   "FITB": {
     "sector": "Financial Services",
@@ -2727,7 +2727,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:50"
+    "fetched_at": "2026-12-12T12:08:13"
   },
   "OSPN": {
     "sector": "Technology",
@@ -2763,7 +2763,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:56"
+    "fetched_at": "2026-12-12T12:08:05"
   },
   "WTFC": {
     "sector": "Financial Services",
@@ -2781,7 +2781,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:40"
+    "fetched_at": "2026-12-12T12:07:10"
   },
   "METC": {
     "sector": "Basic Materials",
@@ -2793,13 +2793,13 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:09"
+    "fetched_at": "2026-12-12T12:07:50"
   },
   "URNM": {
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:21"
+    "fetched_at": "2026-12-12T12:07:07"
   },
   "DOCU": {
     "sector": "Technology",
@@ -2859,7 +2859,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:37"
+    "fetched_at": "2026-12-12T12:07:37"
   },
   "QCOM": {
     "sector": "Technology",
@@ -2967,7 +2967,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:35"
+    "fetched_at": "2026-12-12T12:07:49"
   },
   "ROOT": {
     "sector": "Financial Services",
@@ -2997,7 +2997,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:48"
+    "fetched_at": "2026-12-12T12:08:05"
   },
   "BATRK": {
     "sector": "Communication Services",
@@ -3015,7 +3015,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:10"
+    "fetched_at": "2026-12-12T12:07:32"
   },
   "GRVY": {
     "sector": "Communication Services",
@@ -3069,7 +3069,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:19"
+    "fetched_at": "2026-12-12T12:07:33"
   },
   "VLYPN": {
     "sector": "Financial Services",
@@ -3141,7 +3141,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:34"
+    "fetched_at": "2026-12-12T12:07:31"
   },
   "NRIM": {
     "sector": "Financial Services",
@@ -3177,7 +3177,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:06"
+    "fetched_at": "2026-12-12T12:07:42"
   },
   "PNTG": {
     "sector": "Healthcare",
@@ -3189,7 +3189,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:34"
+    "fetched_at": "2026-12-12T12:07:46"
   },
   "CHMG": {
     "sector": "Financial Services",
@@ -3201,7 +3201,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:02"
+    "fetched_at": "2026-12-12T12:08:12"
   },
   "STBA": {
     "sector": "Financial Services",
@@ -3525,7 +3525,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:40"
+    "fetched_at": "2026-12-12T12:07:36"
   },
   "FMNB": {
     "sector": "Financial Services",
@@ -3543,13 +3543,13 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:22"
+    "fetched_at": "2026-12-12T12:07:23"
   },
   "EEM": {
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:21"
+    "fetched_at": "2026-12-12T12:08:15"
   },
   "WIX": {
     "sector": "Technology",
@@ -3843,7 +3843,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:03"
+    "fetched_at": "2026-12-12T12:07:33"
   },
   "IMCR": {
     "sector": "Healthcare",
@@ -3855,7 +3855,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:11"
+    "fetched_at": "2026-12-12T12:07:53"
   },
   "FOXF": {
     "sector": "Consumer Cyclical",
@@ -4017,7 +4017,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:07"
+    "fetched_at": "2026-12-12T12:07:41"
   },
   "INDB": {
     "sector": "Financial Services",
@@ -4197,7 +4197,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:14"
+    "fetched_at": "2026-12-12T12:07:12"
   },
   "EFSCP": {
     "sector": "Financial Services",
@@ -4287,7 +4287,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:18"
+    "fetched_at": "2026-12-12T12:07:28"
   },
   "WEN": {
     "sector": "Consumer Cyclical",
@@ -4437,7 +4437,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:46"
+    "fetched_at": "2026-12-12T12:07:24"
   },
   "NTRSO": {
     "sector": "Financial Services",
@@ -4653,7 +4653,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:55"
+    "fetched_at": "2026-12-12T12:08:07"
   },
   "OXLCP": {
     "sector": "Financial Services",
@@ -4707,7 +4707,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:43"
+    "fetched_at": "2026-12-12T12:08:08"
   },
   "AUR": {
     "sector": "Consumer Cyclical",
@@ -5085,13 +5085,13 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:42"
+    "fetched_at": "2026-12-12T12:07:37"
   },
   "VTI": {
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:21"
+    "fetched_at": "2026-12-12T12:07:44"
   },
   "DSGR": {
     "sector": "Industrials",
@@ -5163,7 +5163,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:58"
+    "fetched_at": "2026-12-12T12:08:15"
   },
   "MAMA": {
     "sector": "Consumer Defensive",
@@ -5211,7 +5211,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:00"
+    "fetched_at": "2026-12-12T12:08:04"
   },
   "BMRN": {
     "sector": "Healthcare",
@@ -5223,7 +5223,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:36"
+    "fetched_at": "2026-12-12T12:07:39"
   },
   "TCPC": {
     "sector": "Financial Services",
@@ -5331,7 +5331,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:40"
+    "fetched_at": "2026-12-12T12:08:09"
   },
   "BCAX": {
     "sector": "Healthcare",
@@ -5421,7 +5421,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:35"
+    "fetched_at": "2026-12-12T12:07:22"
   },
   "ZS": {
     "sector": "Technology",
@@ -5499,7 +5499,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:04"
+    "fetched_at": "2026-12-12T12:07:59"
   },
   "KDP": {
     "sector": "Consumer Defensive",
@@ -5535,7 +5535,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:13"
+    "fetched_at": "2026-12-12T12:08:12"
   },
   "CELH": {
     "sector": "Consumer Defensive",
@@ -5571,7 +5571,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:44"
+    "fetched_at": "2026-12-12T12:08:09"
   },
   "VOD": {
     "sector": "Communication Services",
@@ -5685,7 +5685,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:52"
+    "fetched_at": "2026-12-12T12:07:25"
   },
   "CAN": {
     "sector": "Technology",
@@ -5853,7 +5853,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:19"
+    "fetched_at": "2026-12-12T12:08:07"
   },
   "FULTP": {
     "sector": "Financial Services",
@@ -6123,7 +6123,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:34"
+    "fetched_at": "2026-12-12T12:07:19"
   },
   "LKQ": {
     "sector": "Consumer Cyclical",
@@ -6141,7 +6141,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:05"
+    "fetched_at": "2026-12-12T12:07:16"
   },
   "MCRI": {
     "sector": "Consumer Cyclical",
@@ -6525,7 +6525,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:20"
+    "fetched_at": "2026-12-12T12:07:14"
   },
   "CFFN": {
     "sector": "Financial Services",
@@ -6573,7 +6573,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:55"
+    "fetched_at": "2026-12-12T12:07:29"
   },
   "IRTC": {
     "sector": "Healthcare",
@@ -6657,7 +6657,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:59"
+    "fetched_at": "2026-12-12T12:08:00"
   },
   "ALMS": {
     "sector": "Healthcare",
@@ -6759,7 +6759,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:50"
+    "fetched_at": "2026-12-12T12:07:57"
   },
   "CATY": {
     "sector": "Financial Services",
@@ -6777,13 +6777,13 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:33"
+    "fetched_at": "2026-12-12T12:07:05"
   },
   "ADAMH": {
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:10"
+    "fetched_at": "2026-12-12T12:07:13"
   },
   "SMMT": {
     "sector": "Healthcare",
@@ -6825,7 +6825,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:18"
+    "fetched_at": "2026-12-12T12:07:53"
   },
   "LNTH": {
     "sector": "Healthcare",
@@ -6837,7 +6837,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:53"
+    "fetched_at": "2026-12-12T12:07:07"
   },
   "SLN": {
     "sector": "Healthcare",
@@ -6957,7 +6957,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:56"
+    "fetched_at": "2026-12-12T12:07:40"
   },
   "GPAT": {
     "sector": "Financial Services",
@@ -7047,7 +7047,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:38"
+    "fetched_at": "2026-12-12T12:07:16"
   },
   "EOLS": {
     "sector": "Healthcare",
@@ -7173,7 +7173,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:47"
+    "fetched_at": "2026-12-12T12:07:06"
   },
   "HELE": {
     "sector": "Consumer Defensive",
@@ -7263,7 +7263,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:01"
+    "fetched_at": "2026-12-12T12:07:23"
   },
   "EU": {
     "sector": "Energy",
@@ -7437,7 +7437,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:56"
+    "fetched_at": "2026-12-12T12:07:13"
   },
   "IPAR": {
     "sector": "Consumer Defensive",
@@ -7869,7 +7869,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:48"
+    "fetched_at": "2026-12-12T12:07:38"
   },
   "GO": {
     "sector": "Consumer Defensive",
@@ -7881,7 +7881,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:59"
+    "fetched_at": "2026-12-12T12:08:13"
   },
   "CDZIP": {
     "sector": "Utilities",
@@ -7983,7 +7983,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:22"
+    "fetched_at": "2026-12-12T12:08:00"
   },
   "BCAL": {
     "sector": "Financial Services",
@@ -8031,7 +8031,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:57"
+    "fetched_at": "2026-12-12T12:07:15"
   },
   "FCFS": {
     "sector": "Financial Services",
@@ -8097,7 +8097,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:45"
+    "fetched_at": "2026-12-12T12:07:11"
   },
   "ALGT": {
     "sector": "Industrials",
@@ -8115,7 +8115,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:57"
+    "fetched_at": "2026-12-12T12:07:21"
   },
   "ORGO": {
     "sector": "Healthcare",
@@ -8139,7 +8139,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:49"
+    "fetched_at": "2026-12-12T12:07:09"
   },
   "RIGL": {
     "sector": "Healthcare",
@@ -8223,7 +8223,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:08"
+    "fetched_at": "2026-12-12T12:07:20"
   },
   "TTEK": {
     "sector": "Industrials",
@@ -8331,7 +8331,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:41"
+    "fetched_at": "2026-12-12T12:07:00"
   },
   "HSPT": {
     "sector": "Financial Services",
@@ -8553,7 +8553,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:11"
+    "fetched_at": "2026-12-12T12:08:15"
   },
   "CTMX": {
     "sector": "Healthcare",
@@ -8619,7 +8619,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:05"
+    "fetched_at": "2026-12-12T12:07:29"
   },
   "BLFS": {
     "sector": "Healthcare",
@@ -8859,7 +8859,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:15"
+    "fetched_at": "2026-12-12T12:07:37"
   },
   "MRCY": {
     "sector": "Industrials",
@@ -8907,7 +8907,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:09"
+    "fetched_at": "2026-12-12T12:08:08"
   },
   "TREE": {
     "sector": "Financial Services",
@@ -8925,7 +8925,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:53"
+    "fetched_at": "2026-12-12T12:07:47"
   },
   "CCEC": {
     "sector": "Industrials",
@@ -9051,19 +9051,19 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:12"
+    "fetched_at": "2026-12-12T12:07:26"
   },
   "USO": {
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:22"
+    "fetched_at": "2026-12-12T12:07:05"
   },
   "URA": {
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:46"
+    "fetched_at": "2026-12-12T12:07:12"
   },
   "DCBO": {
     "sector": "Technology",
@@ -9231,7 +9231,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:41"
+    "fetched_at": "2026-12-12T12:07:47"
   },
   "DRUG": {
     "sector": "Healthcare",
@@ -9375,7 +9375,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:12"
+    "fetched_at": "2026-12-12T12:07:42"
   },
   "TWST": {
     "sector": "Healthcare",
@@ -9465,7 +9465,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:14"
+    "fetched_at": "2026-12-12T12:07:03"
   },
   "PCVX": {
     "sector": "Healthcare",
@@ -9531,7 +9531,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:17"
+    "fetched_at": "2026-12-12T12:07:54"
   },
   "AGNCN": {
     "sector": "Real Estate",
@@ -9669,7 +9669,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:04"
+    "fetched_at": "2026-12-12T12:07:40"
   },
   "IOSP": {
     "sector": "Basic Materials",
@@ -9741,7 +9741,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:38"
+    "fetched_at": "2026-12-12T12:07:14"
   },
   "ULH": {
     "sector": "Industrials",
@@ -9855,7 +9855,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:06"
+    "fetched_at": "2026-12-12T12:07:56"
   },
   "ALCO": {
     "sector": "Consumer Defensive",
@@ -9927,7 +9927,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:47"
+    "fetched_at": "2026-12-12T12:07:44"
   },
   "RDAC": {
     "sector": "Financial Services",
@@ -10059,7 +10059,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:44"
+    "fetched_at": "2026-12-12T12:07:56"
   },
   "MKSI": {
     "sector": "Technology",
@@ -10162,7 +10162,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:52"
+    "fetched_at": "2026-12-12T12:07:20"
   },
   "CMPX": {
     "sector": "Healthcare",
@@ -10174,7 +10174,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:51"
+    "fetched_at": "2026-12-12T12:07:22"
   },
   "AEBI": {
     "sector": "Industrials",
@@ -10246,7 +10246,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:47"
+    "fetched_at": "2026-12-12T12:07:54"
   },
   "OPAL": {
     "sector": "Utilities",
@@ -10318,7 +10318,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:11"
+    "fetched_at": "2026-12-12T12:07:43"
   },
   "AXTI": {
     "sector": "Technology",
@@ -10420,7 +10420,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:14"
+    "fetched_at": "2026-12-12T12:08:03"
   },
   "GLIBK": {
     "sector": "Communication Services",
@@ -10618,7 +10618,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:39"
+    "fetched_at": "2026-12-12T12:07:19"
   },
   "NBTX": {
     "sector": "Healthcare",
@@ -10654,7 +10654,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:48"
+    "fetched_at": "2026-12-12T12:07:50"
   },
   "JD": {
     "sector": "Consumer Cyclical",
@@ -10798,13 +10798,13 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:08"
+    "fetched_at": "2026-12-12T12:08:08"
   },
   "XLB": {
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:09"
+    "fetched_at": "2026-12-12T12:07:58"
   },
   "CSGS": {
     "sector": "Technology",
@@ -10858,7 +10858,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:08"
+    "fetched_at": "2026-12-12T12:07:29"
   },
   "PTON": {
     "sector": "Consumer Cyclical",
@@ -11122,7 +11122,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:45"
+    "fetched_at": "2026-12-12T12:08:09"
   },
   "AMZN": {
     "sector": "Consumer Cyclical",
@@ -11164,7 +11164,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:58"
+    "fetched_at": "2026-12-12T12:07:19"
   },
   "TILE": {
     "sector": "Consumer Cyclical",
@@ -11536,7 +11536,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:49"
+    "fetched_at": "2026-12-12T12:07:59"
   },
   "ADAMM": {
     "sector": "Real Estate",
@@ -11608,7 +11608,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:35"
+    "fetched_at": "2026-12-12T12:07:52"
   },
   "GTERA": {
     "sector": "Financial Services",
@@ -11650,7 +11650,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:10"
+    "fetched_at": "2026-12-12T12:07:28"
   },
   "BACC": {
     "sector": "Financial Services",
@@ -11662,19 +11662,19 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:16"
+    "fetched_at": "2026-12-12T12:07:08"
   },
   "TMUSI": {
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:37"
+    "fetched_at": "2026-12-12T12:07:18"
   },
   "TMUSZ": {
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:38"
+    "fetched_at": "2026-12-12T12:07:01"
   },
   "FLY": {
     "sector": "Industrials",
@@ -11716,7 +11716,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:23"
+    "fetched_at": "2026-12-12T12:08:07"
   },
   "HVMCU": {
     "sector": "Financial Services",
@@ -11890,7 +11890,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:56"
+    "fetched_at": "2026-12-12T12:07:51"
   },
   "LGN": {
     "sector": "Industrials",
@@ -12178,7 +12178,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:35"
+    "fetched_at": "2026-12-12T12:07:38"
   },
   "TJX": {
     "sector": "Consumer Cyclical",
@@ -12400,7 +12400,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:43"
+    "fetched_at": "2026-12-12T12:07:13"
   },
   "CNO": {
     "sector": "Financial Services",
@@ -12436,7 +12436,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:51"
+    "fetched_at": "2026-12-12T12:07:48"
   },
   "ESRT": {
     "sector": "Real Estate",
@@ -12448,7 +12448,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:44"
+    "fetched_at": "2026-12-12T12:07:52"
   },
   "QGEN": {
     "sector": "Healthcare",
@@ -12496,7 +12496,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:22"
+    "fetched_at": "2026-12-12T12:07:41"
   },
   "FFC": {
     "sector": "Financial Services",
@@ -12736,7 +12736,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:38"
+    "fetched_at": "2026-12-12T12:07:41"
   },
   "NC": {
     "sector": "Energy",
@@ -12820,7 +12820,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:08"
+    "fetched_at": "2026-12-12T12:07:26"
   },
   "KEN": {
     "sector": "Utilities",
@@ -12934,7 +12934,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:46"
+    "fetched_at": "2026-12-12T12:07:46"
   },
   "VTMX": {
     "sector": "Real Estate",
@@ -13288,7 +13288,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:44"
+    "fetched_at": "2026-12-12T12:07:35"
   },
   "MCY": {
     "sector": "Financial Services",
@@ -13450,7 +13450,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:47"
+    "fetched_at": "2026-12-12T12:07:50"
   },
   "CNC": {
     "sector": "Healthcare",
@@ -13570,7 +13570,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:00"
+    "fetched_at": "2026-12-12T12:07:39"
   },
   "TS": {
     "sector": "Energy",
@@ -13642,7 +13642,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:55"
+    "fetched_at": "2026-12-12T12:08:10"
   },
   "KVYO": {
     "sector": "Technology",
@@ -13654,7 +13654,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:50"
+    "fetched_at": "2026-12-12T12:07:34"
   },
   "VTR": {
     "sector": "Real Estate",
@@ -13738,7 +13738,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:11"
+    "fetched_at": "2026-12-12T12:07:55"
   },
   "CTO": {
     "sector": "Real Estate",
@@ -13900,7 +13900,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:47"
+    "fetched_at": "2026-12-12T12:08:12"
   },
   "BRSP": {
     "sector": "Real Estate",
@@ -14164,7 +14164,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:34"
+    "fetched_at": "2026-12-12T12:07:05"
   },
   "TFII": {
     "sector": "Industrials",
@@ -14470,7 +14470,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:42"
+    "fetched_at": "2026-12-12T12:07:44"
   },
   "AVNT": {
     "sector": "Basic Materials",
@@ -14548,7 +14548,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:12"
+    "fetched_at": "2026-12-12T12:07:28"
   },
   "CBAN": {
     "sector": "Financial Services",
@@ -14692,7 +14692,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:16"
+    "fetched_at": "2026-12-12T12:07:33"
   },
   "MTH": {
     "sector": "Consumer Cyclical",
@@ -14710,7 +14710,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:04"
+    "fetched_at": "2026-12-12T12:07:11"
   },
   "FTW": {
     "sector": "Energy",
@@ -14872,7 +14872,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:07"
+    "fetched_at": "2026-12-12T12:07:17"
   },
   "SITE": {
     "sector": "Industrials",
@@ -14890,7 +14890,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:09"
+    "fetched_at": "2026-12-12T12:07:54"
   },
   "UCB": {
     "sector": "Financial Services",
@@ -14950,7 +14950,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:36"
+    "fetched_at": "2026-12-12T12:07:23"
   },
   "RCUS": {
     "sector": "Healthcare",
@@ -15064,7 +15064,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:18"
+    "fetched_at": "2026-12-12T12:07:31"
   },
   "BMEZ": {
     "sector": "Financial Services",
@@ -15082,7 +15082,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:22"
+    "fetched_at": "2026-12-12T12:07:24"
   },
   "SRE": {
     "sector": "Utilities",
@@ -15190,7 +15190,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:34"
+    "fetched_at": "2026-12-12T12:07:17"
   },
   "RDW": {
     "sector": "Industrials",
@@ -15232,7 +15232,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:09"
+    "fetched_at": "2026-12-12T12:07:35"
   },
   "FPF": {
     "sector": "Financial Services",
@@ -15292,7 +15292,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:20"
+    "fetched_at": "2026-12-12T12:08:01"
   },
   "YEXT": {
     "sector": "Technology",
@@ -15814,7 +15814,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:03"
+    "fetched_at": "2026-12-12T12:08:11"
   },
   "OMC": {
     "sector": "Communication Services",
@@ -15886,7 +15886,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:05"
+    "fetched_at": "2026-12-12T12:07:51"
   },
   "TKC": {
     "sector": "Communication Services",
@@ -15898,7 +15898,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:01"
+    "fetched_at": "2026-12-12T12:07:55"
   },
   "ETO": {
     "sector": "Financial Services",
@@ -15928,7 +15928,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:36"
+    "fetched_at": "2026-12-12T12:07:27"
   },
   "DIS": {
     "sector": "Communication Services",
@@ -16000,13 +16000,13 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:35"
+    "fetched_at": "2026-12-12T12:08:10"
   },
   "JBK": {
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:12"
+    "fetched_at": "2026-12-12T12:07:56"
   },
   "AIG": {
     "sector": "Financial Services",
@@ -16084,7 +16084,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:59"
+    "fetched_at": "2026-12-12T12:08:11"
   },
   "RH": {
     "sector": "Consumer Cyclical",
@@ -16132,7 +16132,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:02"
+    "fetched_at": "2026-12-12T12:07:32"
   },
   "BUI": {
     "sector": "Financial Services",
@@ -16282,7 +16282,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:17"
+    "fetched_at": "2026-12-12T12:07:39"
   },
   "NEM": {
     "sector": "Basic Materials",
@@ -16492,7 +16492,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:15"
+    "fetched_at": "2026-12-12T12:08:08"
   },
   "SNDA": {
     "sector": "Healthcare",
@@ -16534,7 +16534,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:15"
+    "fetched_at": "2026-12-12T12:07:35"
   },
   "ADX": {
     "sector": "Financial Services",
@@ -16570,7 +16570,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:04"
+    "fetched_at": "2026-12-12T12:07:06"
   },
   "NPK": {
     "sector": "Industrials",
@@ -16606,7 +16606,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:03"
+    "fetched_at": "2026-12-12T12:07:58"
   },
   "HG": {
     "sector": "Financial Services",
@@ -16666,7 +16666,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:02"
+    "fetched_at": "2026-12-12T12:07:25"
   },
   "CURB": {
     "sector": "Real Estate",
@@ -16858,7 +16858,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:11"
+    "fetched_at": "2026-12-12T12:07:56"
   },
   "BBAR": {
     "sector": "Financial Services",
@@ -16870,13 +16870,13 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:21"
+    "fetched_at": "2026-12-12T12:07:25"
   },
   "CIMP": {
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:13"
+    "fetched_at": "2026-12-12T12:07:36"
   },
   "CDP": {
     "sector": "Real Estate",
@@ -16912,7 +16912,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:39"
+    "fetched_at": "2026-12-12T12:08:02"
   },
   "CRH": {
     "sector": "Basic Materials",
@@ -17044,7 +17044,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:43"
+    "fetched_at": "2026-12-12T12:07:00"
   },
   "APG": {
     "sector": "Industrials",
@@ -17080,7 +17080,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:06"
+    "fetched_at": "2026-12-12T12:07:02"
   },
   "TDW": {
     "sector": "Energy",
@@ -17224,7 +17224,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:42"
+    "fetched_at": "2026-12-12T12:08:02"
   },
   "MAN": {
     "sector": "Industrials",
@@ -17284,7 +17284,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:38"
+    "fetched_at": "2026-12-12T12:07:01"
   },
   "ARX": {
     "sector": "Financial Services",
@@ -17296,7 +17296,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:52"
+    "fetched_at": "2026-12-12T12:08:06"
   },
   "TNC": {
     "sector": "Industrials",
@@ -17308,7 +17308,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:35"
+    "fetched_at": "2026-12-12T12:07:43"
   },
   "ONTO": {
     "sector": "Technology",
@@ -17452,7 +17452,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:20"
+    "fetched_at": "2026-12-12T12:07:26"
   },
   "OBE": {
     "sector": "Energy",
@@ -17476,7 +17476,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:54"
+    "fetched_at": "2026-12-12T12:07:11"
   },
   "CVI": {
     "sector": "Energy",
@@ -17488,7 +17488,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:07"
+    "fetched_at": "2026-12-12T12:07:59"
   },
   "VIST": {
     "sector": "Energy",
@@ -17602,7 +17602,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:00"
+    "fetched_at": "2026-12-12T12:07:34"
   },
   "RMD": {
     "sector": "Healthcare",
@@ -17800,7 +17800,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:58"
+    "fetched_at": "2026-12-12T12:08:04"
   },
   "KEX": {
     "sector": "Industrials",
@@ -17932,7 +17932,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:04"
+    "fetched_at": "2026-12-12T12:07:48"
   },
   "MLM": {
     "sector": "Basic Materials",
@@ -17974,7 +17974,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:01"
+    "fetched_at": "2026-12-12T12:07:02"
   },
   "U": {
     "sector": "Technology",
@@ -18352,7 +18352,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:41"
+    "fetched_at": "2026-12-12T12:07:42"
   },
   "WT": {
     "sector": "Financial Services",
@@ -18382,7 +18382,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:39"
+    "fetched_at": "2026-12-12T12:07:08"
   },
   "WY": {
     "sector": "Real Estate",
@@ -18484,7 +18484,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:49"
+    "fetched_at": "2026-12-12T12:07:46"
   },
   "CCK": {
     "sector": "Consumer Cyclical",
@@ -18669,8 +18669,8 @@
   "SI": {
     "sector": "",
     "industry": "",
-    "marketCap": 498376032,
-    "fetched_at": "2026-12-11T11:36:13"
+    "marketCap": 503606688,
+    "fetched_at": "2026-12-12T12:07:15"
   },
   "TSM": {
     "sector": "Technology",
@@ -18700,7 +18700,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:39"
+    "fetched_at": "2026-12-12T12:08:02"
   },
   "VNO": {
     "sector": "Real Estate",
@@ -18724,7 +18724,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:54"
+    "fetched_at": "2026-12-12T12:07:15"
   },
   "HPP": {
     "sector": "Real Estate",
@@ -18736,7 +18736,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:18"
+    "fetched_at": "2026-12-12T12:08:05"
   },
   "CL": {
     "sector": "Consumer Defensive",
@@ -18772,7 +18772,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:57"
+    "fetched_at": "2026-12-12T12:08:13"
   },
   "EXK": {
     "sector": "Basic Materials",
@@ -18976,7 +18976,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:50"
+    "fetched_at": "2026-12-12T12:07:18"
   },
   "NYT": {
     "sector": "Communication Services",
@@ -19174,7 +19174,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:45"
+    "fetched_at": "2026-12-12T12:07:22"
   },
   "UNM": {
     "sector": "Financial Services",
@@ -19234,7 +19234,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:44"
+    "fetched_at": "2026-12-12T12:07:57"
   },
   "FRA": {
     "sector": "Financial Services",
@@ -19294,7 +19294,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:46"
+    "fetched_at": "2026-12-12T12:07:17"
   },
   "ITW": {
     "sector": "Industrials",
@@ -19318,7 +19318,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:19"
+    "fetched_at": "2026-12-12T12:07:08"
   },
   "ONIT": {
     "sector": "Financial Services",
@@ -19342,7 +19342,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:03"
+    "fetched_at": "2026-12-12T12:07:55"
   },
   "IEX": {
     "sector": "Industrials",
@@ -19768,7 +19768,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:15"
+    "fetched_at": "2026-12-12T12:07:46"
   },
   "TDAY": {
     "sector": "Communication Services",
@@ -19930,7 +19930,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:48"
+    "fetched_at": "2026-12-12T12:07:43"
   },
   "OXY": {
     "sector": "Energy",
@@ -20044,7 +20044,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:12"
+    "fetched_at": "2026-12-12T12:07:27"
   },
   "GME": {
     "sector": "Consumer Cyclical",
@@ -20242,7 +20242,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:15"
+    "fetched_at": "2026-12-12T12:08:03"
   },
   "SE": {
     "sector": "Consumer Cyclical",
@@ -20254,7 +20254,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:08"
+    "fetched_at": "2026-12-12T12:08:06"
   },
   "CNM": {
     "sector": "Industrials",
@@ -20278,7 +20278,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:20"
+    "fetched_at": "2026-12-12T12:07:04"
   },
   "UA": {
     "sector": "Consumer Cyclical",
@@ -20542,7 +20542,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:53"
+    "fetched_at": "2026-12-12T12:08:01"
   },
   "SAM": {
     "sector": "Consumer Defensive",
@@ -21292,7 +21292,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:56"
+    "fetched_at": "2026-12-12T12:07:48"
   },
   "VMO": {
     "sector": "Financial Services",
@@ -21333,8 +21333,8 @@
   "NIQ": {
     "sector": "",
     "industry": "",
-    "marketCap": 5035402240,
-    "fetched_at": "2026-12-11T11:35:57"
+    "marketCap": 4858203648,
+    "fetched_at": "2026-12-12T12:07:52"
   },
   "APD": {
     "sector": "Basic Materials",
@@ -21388,7 +21388,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:00"
+    "fetched_at": "2026-12-12T12:07:53"
   },
   "ORN": {
     "sector": "Industrials",
@@ -21460,7 +21460,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:37"
+    "fetched_at": "2026-12-12T12:08:04"
   },
   "IAG": {
     "sector": "Basic Materials",
@@ -21622,7 +21622,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:45"
+    "fetched_at": "2026-12-12T12:07:20"
   },
   "KTF": {
     "sector": "Financial Services",
@@ -21952,7 +21952,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:53"
+    "fetched_at": "2026-12-12T12:07:21"
   },
   "AYI": {
     "sector": "Industrials",
@@ -21988,7 +21988,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:05"
+    "fetched_at": "2026-12-12T12:07:18"
   },
   "ELV": {
     "sector": "Healthcare",
@@ -22120,7 +22120,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:58"
+    "fetched_at": "2026-12-12T12:07:47"
   },
   "OTF": {
     "sector": "Financial Services",
@@ -22258,7 +22258,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:18"
+    "fetched_at": "2026-12-12T12:08:06"
   },
   "DCO": {
     "sector": "Industrials",
@@ -22396,7 +22396,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:54"
+    "fetched_at": "2026-12-12T12:07:02"
   },
   "KWR": {
     "sector": "Basic Materials",
@@ -22552,7 +22552,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:36"
+    "fetched_at": "2026-12-12T12:07:49"
   },
   "CTRE": {
     "sector": "Real Estate",
@@ -22624,7 +22624,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:16"
+    "fetched_at": "2026-12-12T12:07:49"
   },
   "PUMP": {
     "sector": "Energy",
@@ -22846,7 +22846,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:05"
+    "fetched_at": "2026-12-12T12:07:17"
   },
   "BOOT": {
     "sector": "Consumer Cyclical",
@@ -22894,13 +22894,13 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:45"
+    "fetched_at": "2026-12-12T12:07:02"
   },
   "PMTU": {
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:39"
+    "fetched_at": "2026-12-12T12:07:12"
   },
   "GFI": {
     "sector": "Basic Materials",
@@ -22912,7 +22912,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:01"
+    "fetched_at": "2026-12-12T12:07:30"
   },
   "HOV": {
     "sector": "Consumer Cyclical",
@@ -23020,7 +23020,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:17"
+    "fetched_at": "2026-12-12T12:07:09"
   },
   "PKG": {
     "sector": "Consumer Cyclical",
@@ -23038,7 +23038,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:01"
+    "fetched_at": "2026-12-12T12:07:38"
   },
   "ESTC": {
     "sector": "Technology",
@@ -23206,7 +23206,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:42"
+    "fetched_at": "2026-12-12T12:07:11"
   },
   "JENA": {
     "sector": "Financial Services",
@@ -23266,7 +23266,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:50"
+    "fetched_at": "2026-12-12T12:07:59"
   },
   "BNL": {
     "sector": "Real Estate",
@@ -23332,7 +23332,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:36"
+    "fetched_at": "2026-12-12T12:07:27"
   },
   "ARCO": {
     "sector": "Consumer Cyclical",
@@ -23434,7 +23434,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:06"
+    "fetched_at": "2026-12-12T12:07:07"
   },
   "DT": {
     "sector": "Technology",
@@ -23445,8 +23445,8 @@
   "LION": {
     "sector": "",
     "industry": "",
-    "marketCap": 4092561152,
-    "fetched_at": "2026-12-11T11:35:54"
+    "marketCap": 4125325568,
+    "fetched_at": "2026-12-12T12:07:10"
   },
   "SXI": {
     "sector": "Industrials",
@@ -23560,7 +23560,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:14"
+    "fetched_at": "2026-12-12T12:08:15"
   },
   "THG": {
     "sector": "Financial Services",
@@ -23590,7 +23590,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:14"
+    "fetched_at": "2026-12-12T12:08:11"
   },
   "ACHR": {
     "sector": "Industrials",
@@ -23656,7 +23656,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:33"
+    "fetched_at": "2026-12-12T12:07:45"
   },
   "AMBP": {
     "sector": "Consumer Cyclical",
@@ -23674,7 +23674,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:41"
+    "fetched_at": "2026-12-12T12:08:14"
   },
   "PXED": {
     "sector": "Consumer Defensive",
@@ -23704,7 +23704,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:13"
+    "fetched_at": "2026-12-12T12:07:24"
   },
   "SOC": {
     "sector": "Energy",
@@ -23740,7 +23740,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:40"
+    "fetched_at": "2026-12-12T12:07:45"
   },
   "BDCI": {
     "sector": "Financial Services",
@@ -23835,8 +23835,8 @@
   "ZIP": {
     "sector": "Communication Services",
     "industry": "Internet Content & Information",
-    "marketCap": 483482720,
-    "fetched_at": "2026-11-12T02:59:09"
+    "marketCap": 556168448,
+    "fetched_at": "2026-12-12T12:07:32"
   },
   "USAS": {
     "sector": "Basic Materials",
@@ -24009,8 +24009,8 @@
   "EVMN": {
     "sector": "Healthcare",
     "industry": "Biotechnology",
-    "marketCap": 312838016,
-    "fetched_at": "2026-11-12T02:58:48"
+    "marketCap": 331625888,
+    "fetched_at": "2026-12-12T12:07:33"
   },
   "BTE": {
     "sector": "Energy",
@@ -24094,7 +24094,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:52"
+    "fetched_at": "2026-12-12T12:07:36"
   },
   "EVOX": {
     "sector": "Financial Services",
@@ -24256,7 +24256,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:51"
+    "fetched_at": "2026-12-12T12:08:10"
   },
   "ACCO": {
     "sector": "Industrials",
@@ -24274,7 +24274,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:17"
+    "fetched_at": "2026-12-12T12:07:24"
   },
   "ITHA": {
     "sector": "Financial Services",
@@ -24358,7 +24358,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:57"
+    "fetched_at": "2026-12-12T12:08:01"
   },
   "EVI": {
     "sector": "Industrials",
@@ -24370,19 +24370,19 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:55"
+    "fetched_at": "2026-12-12T12:07:04"
   },
   "INR": {
     "sector": "Energy",
     "industry": "Oil & Gas E&P",
-    "marketCap": 852407744,
-    "fetched_at": "2026-11-12T02:59:02"
+    "marketCap": 1171356288,
+    "fetched_at": "2026-12-12T12:07:53"
   },
   "SFB": {
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:59"
+    "fetched_at": "2026-12-12T12:07:21"
   },
   "YSS": {
     "sector": "Industrials",
@@ -24436,7 +24436,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:03"
+    "fetched_at": "2026-12-12T12:07:20"
   },
   "SLQT": {
     "sector": "Financial Services",
@@ -24466,7 +24466,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:51"
+    "fetched_at": "2026-12-12T12:07:26"
   },
   "FPS": {
     "sector": "Industrials",
@@ -24520,7 +24520,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:17"
+    "fetched_at": "2026-12-12T12:07:40"
   },
   "AGMB": {
     "sector": "Healthcare",
@@ -24532,7 +24532,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:36:16"
+    "fetched_at": "2026-12-12T12:08:02"
   },
   "EGG": {
     "sector": "Industrials",
@@ -24580,7 +24580,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:49"
+    "fetched_at": "2026-12-12T12:07:29"
   },
   "MEVO": {
     "sector": "Financial Services",
@@ -24604,7 +24604,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-11T11:35:58"
+    "fetched_at": "2026-12-12T12:07:05"
   },
   "DBCA": {
     "sector": "Financial Services",
@@ -24617,5 +24617,23 @@
     "industry": "Shell Companies",
     "marketCap": 366795616,
     "fetched_at": "2026-12-11T11:35:51"
+  },
+  "GENB": {
+    "sector": "Healthcare",
+    "industry": "Biotechnology",
+    "marketCap": 1346478208,
+    "fetched_at": "2026-12-12T12:07:14"
+  },
+  "SORN": {
+    "sector": "Financial Services",
+    "industry": "Shell Companies",
+    "marketCap": 350806720,
+    "fetched_at": "2026-12-12T12:07:30"
+  },
+  "ARTC": {
+    "sector": "Financial Services",
+    "industry": "Shell Companies",
+    "marketCap": 350771648,
+    "fetched_at": "2026-12-12T12:07:34"
   }
 }
