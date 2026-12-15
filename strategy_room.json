@@ -1,5 +1,5 @@
 {
-  "data_date": "2026-12-14",
+  "data_date": "2026-12-15",
   "track": "g3+g0+g1+g2",
   "logic_version": "v6.15(v2.4)",
   "nav": 0.8118,
@@ -20,22 +20,22 @@
   ],
   "benchmarks": {
     "strat": -18.82,
-    "spy": -5.51,
-    "qqq": -9.55,
-    "tqqq": -35.53
+    "spy": -6.79,
+    "qqq": -10.4,
+    "tqqq": -37.36
   },
   "risk": {
-    "days": 143,
+    "days": 144,
     "ret": -18.82,
-    "sharpe": -1.63,
-    "sortino": -0.88,
-    "vol": 21.9,
+    "sharpe": -1.62,
+    "sortino": -0.87,
+    "vol": 21.8,
     "mdd": -24.2,
     "ret_mdd": 0.78,
     "day_hi": 3.9,
     "day_lo": -12.8,
-    "alpha_voo": -13.31,
-    "alpha_qqq": -9.27
+    "alpha_voo": -12.03,
+    "alpha_qqq": -8.42
   },
   "trades": {
     "n": 33,
@@ -763,6 +763,11 @@
       "date": "2026-12-14",
       "nav": 0.8118,
       "chg": 0.01
+    },
+    {
+      "date": "2026-12-15",
+      "nav": 0.8118,
+      "chg": 0.01
     }
   ],
   "holdings": [],
@@ -1123,7 +1128,7 @@
       "rally_low": 6882.66,
       "rally_low_date": "2026-11-20",
       "status": "rally",
-      "rally_day": 14,
+      "rally_day": 16,
       "ftd_date": null,
       "ftd_day": null,
       "ftd_gain_pct": null,
@@ -1251,6 +1256,22 @@
           "vol": 6409710000,
           "volc": 18.2,
           "note": "상승폭 미충족"
+        },
+        {
+          "d": "2026-12-14",
+          "day": 15,
+          "chg": -1.15,
+          "vol": 5560250000,
+          "volc": -13.3,
+          "note": "하락일"
+        },
+        {
+          "d": "2026-12-15",
+          "day": 16,
+          "chg": -0.26,
+          "vol": 947596655,
+          "volc": -83.0,
+          "note": "하락일"
         }
       ],
       "name": "S&P 500",
@@ -1260,7 +1281,7 @@
       "rally_low": 22513.01,
       "rally_low_date": "2026-11-20",
       "status": "rally",
-      "rally_day": 14,
+      "rally_day": 16,
       "ftd_date": null,
       "ftd_day": null,
       "ftd_gain_pct": null,
@@ -1388,6 +1409,22 @@
           "vol": 10774480000,
           "volc": 14.9,
           "note": "상승폭 미충족"
+        },
+        {
+          "d": "2026-12-14",
+          "day": 15,
+          "chg": -1.18,
+          "vol": 8671120000,
+          "volc": -19.5,
+          "note": "하락일"
+        },
+        {
+          "d": "2026-12-15",
+          "day": 16,
+          "chg": 0.37,
+          "vol": 3658447000,
+          "volc": -57.8,
+          "note": "상승폭·거래량 미충족"
         }
       ],
       "name": "NASDAQ",
@@ -1397,7 +1434,7 @@
       "rally_low": 2577.09,
       "rally_low_date": "2026-11-20",
       "status": "rally",
-      "rally_day": 14,
+      "rally_day": 16,
       "ftd_date": null,
       "ftd_day": null,
       "ftd_gain_pct": null,
@@ -1525,6 +1562,22 @@
           "vol": 6409710000,
           "volc": 18.2,
           "note": "하락일"
+        },
+        {
+          "d": "2026-12-14",
+          "day": 15,
+          "chg": -0.97,
+          "vol": 5560250000,
+          "volc": -13.3,
+          "note": "하락일"
+        },
+        {
+          "d": "2026-12-15",
+          "day": 16,
+          "chg": -0.41,
+          "vol": null,
+          "volc": -100.0,
+          "note": "하락일"
         }
       ],
       "name": "Russell 2000",
@@ -1533,20 +1586,18 @@
   },
   "market_idx": {
     "sp": {
-      "last": 7066.17,
-      "chg_pct": 0.28,
-      "w1": -3.16,
-      "m1": -7.26,
+      "last": 6966.33,
+      "chg_pct": -0.26,
+      "w1": -4.01,
+      "m1": -7.87,
       "gaps": {
-        "ma21": -2.98,
-        "ma50": -5.91,
-        "ma200": -4.18
+        "ma21": -3.59,
+        "ma50": -6.85,
+        "ma200": -5.54
       },
       "stage": 4,
       "stage_label": "하락 추세",
       "spark": [
-        7650.5,
-        7764.7,
         7764.64,
         7706.03,
         7704.13,
@@ -1604,7 +1655,9 @@
         7257.08,
         7258.07,
         7046.57,
-        7066.17
+        7066.17,
+        6984.58,
+        6966.33
       ],
       "dd_count": 9,
       "dd_weighted": 9.0,
@@ -1676,8 +1729,6 @@
       "dd_strip": [
         null,
         null,
-        null,
-        null,
         "regular",
         null,
         "regular",
@@ -1698,26 +1749,26 @@
         null,
         null,
         "regular",
+        null,
+        null,
         null
       ],
       "name": "S&P 500",
       "ticker": "^GSPC"
     },
     "nasdaq": {
-      "last": 23587.96,
-      "chg_pct": 1.09,
-      "w1": -2.48,
-      "m1": -7.38,
+      "last": 23394.76,
+      "chg_pct": 0.37,
+      "w1": -2.63,
+      "m1": -6.93,
       "gaps": {
-        "ma21": -2.41,
-        "ma50": -7.08,
-        "ma200": -6.56
+        "ma21": -2.48,
+        "ma50": -7.26,
+        "ma200": -7.35
       },
       "stage": 4,
       "stage_label": "하락 추세",
       "spark": [
-        26522.54,
-        27122.09,
         27244.28,
         26936.04,
         26939.37,
@@ -1775,7 +1826,9 @@
         24026.11,
         24063.38,
         23334.34,
-        23587.96
+        23587.96,
+        23308.75,
+        23394.76
       ],
       "dd_count": 7,
       "dd_weighted": 7.5,
@@ -1835,8 +1888,6 @@
         null,
         null,
         null,
-        null,
-        null,
         "regular",
         "regular",
         null,
@@ -1855,26 +1906,26 @@
         null,
         null,
         "regular",
+        null,
+        null,
         null
       ],
       "name": "NASDAQ",
       "ticker": "^IXIC"
     },
     "russell": {
-      "last": 2646.16,
-      "chg_pct": -0.26,
-      "w1": -4.57,
-      "m1": -7.03,
+      "last": 2609.76,
+      "chg_pct": -0.41,
+      "w1": -3.93,
+      "m1": -6.48,
       "gaps": {
-        "ma21": -2.72,
-        "ma50": -4.29,
-        "ma200": -6.09
+        "ma21": -3.45,
+        "ma50": -5.3,
+        "ma200": -7.38
       },
       "stage": 4,
       "stage_label": "하락 추세",
       "spark": [
-        2860.4,
-        2875.36,
         2889.92,
         2838.66,
         2835.57,
@@ -1932,7 +1983,9 @@
         2716.49,
         2734.86,
         2653.03,
-        2646.16
+        2646.16,
+        2620.58,
+        2609.76
       ],
       "dd_count": 8,
       "dd_weighted": 8.0,
@@ -1997,8 +2050,6 @@
       "dd_strip": [
         null,
         null,
-        null,
-        null,
         "regular",
         null,
         "regular",
@@ -2019,7 +2070,9 @@
         null,
         null,
         "regular",
-        "regular"
+        "regular",
+        null,
+        null
       ],
       "name": "Russell 2000",
       "ticker": "^RUT"
@@ -2037,36 +2090,12 @@
     "stress": true,
     "l1_lo": 0,
     "l1_hi": 10,
-    "lead_n": 39,
-    "strong_sectors": 1,
+    "lead_n": 34,
+    "strong_sectors": 2,
     "strong_ind": 9,
     "note": "L1 0~10% (스트레스 −15 반영)"
   },
   "daily_history": [
-    {
-      "date": "2026-09-16",
-      "regime": "pressure",
-      "breadth": 46.8,
-      "wdd": 6.0,
-      "alloc_lo": 15,
-      "alloc_hi": 35,
-      "stress": true,
-      "lead_n": 39,
-      "strong_sectors": 7,
-      "t": 2340,
-      "ph": {
-        "4+": 82,
-        "4": 78,
-        "5+": 0,
-        "5": 101,
-        "3": 686,
-        "2": 369,
-        "1": 828,
-        "6": 196,
-        "7": 0,
-        "0": 0
-      }
-    },
     {
       "date": "2026-09-17",
       "regime": "pressure",
@@ -4202,15 +4231,38 @@
         "7": 0,
         "0": 0
       }
+    },
+    {
+      "date": "2026-12-15",
+      "regime": "correction",
+      "breadth": 30.1,
+      "wdd": 9.0,
+      "alloc_lo": 0,
+      "alloc_hi": 10,
+      "stress": true,
+      "lead_n": 34,
+      "strong_sectors": 2,
+      "t": 3240,
+      "ph": {
+        "4+": 15,
+        "4": 35,
+        "5+": 0,
+        "5": 174,
+        "3": 644,
+        "2": 631,
+        "1": 1149,
+        "6": 592,
+        "7": 0,
+        "0": 0
+      }
     }
   ],
   "market_sent": {
     "vix": {
-      "last": 22.91,
-      "chg_pct": -1.46,
-      "ma20": 24.21,
+      "last": 25.05,
+      "chg_pct": 1.79,
+      "ma20": 24.27,
       "spark": [
-        14.21,
         15.18,
         15.67,
         14.87,
@@ -4269,7 +4321,8 @@
         20.73,
         26.23,
         23.25,
-        22.91
+        24.61,
+        25.05
       ],
       "level": "경계"
     }
@@ -5129,9 +5182,15 @@
     },
     {
       "date": "2026-12-14",
-      "spy": 0.9449,
-      "qqq": 0.9045,
-      "tqqq": 0.6447
+      "spy": 0.9344,
+      "qqq": 0.8921,
+      "tqqq": 0.6185
+    },
+    {
+      "date": "2026-12-15",
+      "spy": 0.9321,
+      "qqq": 0.896,
+      "tqqq": 0.6264
     }
   ],
   "_holdings": [],
