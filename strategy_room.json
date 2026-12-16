@@ -1,5 +1,5 @@
 {
-  "data_date": "2026-12-15",
+  "data_date": "2026-12-16",
   "track": "g3+g0+g1+g2",
   "logic_version": "v6.15(v2.4)",
   "nav": 0.8118,
@@ -9,7 +9,7 @@
   "runner_cap": 5,
   "core_count": 0,
   "runner_count": 0,
-  "regime": "🔴 Market in Correction",
+  "regime": "🟠 Rally Attempt",
   "signals": [],
   "gates": [
     "G3 Trigger",
@@ -20,22 +20,22 @@
   ],
   "benchmarks": {
     "strat": -18.82,
-    "spy": -6.79,
-    "qqq": -10.4,
-    "tqqq": -37.36
+    "spy": null,
+    "qqq": null,
+    "tqqq": null
   },
   "risk": {
-    "days": 144,
+    "days": 145,
     "ret": -18.82,
     "sharpe": -1.62,
-    "sortino": -0.87,
-    "vol": 21.8,
+    "sortino": -0.86,
+    "vol": 21.7,
     "mdd": -24.2,
     "ret_mdd": 0.78,
     "day_hi": 3.9,
     "day_lo": -12.8,
-    "alpha_voo": -12.03,
-    "alpha_qqq": -8.42
+    "alpha_voo": null,
+    "alpha_qqq": null
   },
   "trades": {
     "n": 33,
@@ -768,6 +768,11 @@
       "date": "2026-12-15",
       "nav": 0.8118,
       "chg": 0.01
+    },
+    {
+      "date": "2026-12-16",
+      "nav": 0.8118,
+      "chg": 0.01
     }
   ],
   "holdings": [],
@@ -1268,10 +1273,10 @@
         {
           "d": "2026-12-15",
           "day": 16,
-          "chg": -0.26,
-          "vol": 947596655,
-          "volc": -83.0,
-          "note": "하락일"
+          "chg": null,
+          "vol": 3542142000,
+          "volc": -36.3,
+          "note": "상승폭·거래량 미충족"
         }
       ],
       "name": "S&P 500",
@@ -1421,10 +1426,10 @@
         {
           "d": "2026-12-15",
           "day": 16,
-          "chg": 0.37,
-          "vol": 3658447000,
-          "volc": -57.8,
-          "note": "상승폭·거래량 미충족"
+          "chg": null,
+          "vol": 8690359000,
+          "volc": 0.2,
+          "note": "상승폭 미충족"
         }
       ],
       "name": "NASDAQ",
@@ -1574,10 +1579,10 @@
         {
           "d": "2026-12-15",
           "day": 16,
-          "chg": -0.41,
+          "chg": null,
           "vol": null,
           "volc": -100.0,
-          "note": "하락일"
+          "note": "상승폭·거래량 미충족"
         }
       ],
       "name": "Russell 2000",
@@ -1586,14 +1591,14 @@
   },
   "market_idx": {
     "sp": {
-      "last": 6966.33,
-      "chg_pct": -0.26,
-      "w1": -4.01,
-      "m1": -7.87,
+      "last": null,
+      "chg_pct": null,
+      "w1": null,
+      "m1": null,
       "gaps": {
-        "ma21": -3.59,
-        "ma50": -6.85,
-        "ma200": -5.54
+        "ma21": null,
+        "ma50": null,
+        "ma200": null
       },
       "stage": 4,
       "stage_label": "하락 추세",
@@ -1657,7 +1662,7 @@
         7046.57,
         7066.17,
         6984.58,
-        6966.33
+        null
       ],
       "dd_count": 9,
       "dd_weighted": 9.0,
@@ -1757,14 +1762,14 @@
       "ticker": "^GSPC"
     },
     "nasdaq": {
-      "last": 23394.76,
-      "chg_pct": 0.37,
-      "w1": -2.63,
-      "m1": -6.93,
+      "last": null,
+      "chg_pct": null,
+      "w1": null,
+      "m1": null,
       "gaps": {
-        "ma21": -2.48,
-        "ma50": -7.26,
-        "ma200": -7.35
+        "ma21": null,
+        "ma50": null,
+        "ma200": null
       },
       "stage": 4,
       "stage_label": "하락 추세",
@@ -1828,7 +1833,7 @@
         23334.34,
         23587.96,
         23308.75,
-        23394.76
+        null
       ],
       "dd_count": 7,
       "dd_weighted": 7.5,
@@ -1914,14 +1919,14 @@
       "ticker": "^IXIC"
     },
     "russell": {
-      "last": 2609.76,
-      "chg_pct": -0.41,
-      "w1": -3.93,
-      "m1": -6.48,
+      "last": null,
+      "chg_pct": null,
+      "w1": null,
+      "m1": null,
       "gaps": {
-        "ma21": -3.45,
-        "ma50": -5.3,
-        "ma200": -7.38
+        "ma21": null,
+        "ma50": null,
+        "ma200": null
       },
       "stage": 4,
       "stage_label": "하락 추세",
@@ -1985,7 +1990,7 @@
         2653.03,
         2646.16,
         2620.58,
-        2609.76
+        null
       ],
       "dd_count": 8,
       "dd_weighted": 8.0,
@@ -2080,46 +2085,22 @@
   },
   "alloc3l": {
     "lo": 0,
-    "hi": 10,
+    "hi": 0,
     "sub2": 0,
-    "sub3": 0,
-    "sub_total": 0,
+    "sub3": 20,
+    "sub_total": 20,
     "lv2": 0,
-    "lv3": 0,
-    "regime": "correction",
+    "lv3": 1,
+    "regime": "rally",
     "stress": true,
-    "l1_lo": 0,
-    "l1_hi": 10,
-    "lead_n": 34,
-    "strong_sectors": 2,
-    "strong_ind": 9,
-    "note": "L1 0~10% (스트레스 −15 반영)"
+    "l1_lo": 5,
+    "l1_hi": 15,
+    "lead_n": 1,
+    "strong_sectors": 1,
+    "strong_ind": 0,
+    "note": "L1 5~15% −테마20 (스트레스 −15 반영)"
   },
   "daily_history": [
-    {
-      "date": "2026-09-17",
-      "regime": "pressure",
-      "breadth": 43.8,
-      "wdd": 6.0,
-      "alloc_lo": 15,
-      "alloc_hi": 35,
-      "stress": true,
-      "lead_n": 18,
-      "strong_sectors": 5,
-      "t": 1475,
-      "ph": {
-        "4+": 26,
-        "4": 46,
-        "5+": 0,
-        "5": 57,
-        "3": 464,
-        "2": 237,
-        "1": 525,
-        "6": 120,
-        "7": 0,
-        "0": 0
-      }
-    },
     {
       "date": "2026-09-18",
       "regime": "pressure",
@@ -4255,13 +4236,37 @@
         "7": 0,
         "0": 0
       }
+    },
+    {
+      "date": "2026-12-16",
+      "regime": "rally",
+      "breadth": 0.0,
+      "wdd": 9.0,
+      "alloc_lo": 0,
+      "alloc_hi": 0,
+      "stress": true,
+      "lead_n": 1,
+      "strong_sectors": 1,
+      "t": 29,
+      "ph": {
+        "4+": 0,
+        "4": 0,
+        "5+": 0,
+        "5": 1,
+        "3": 7,
+        "2": 9,
+        "1": 11,
+        "6": 1,
+        "7": 0,
+        "0": 0
+      }
     }
   ],
   "market_sent": {
     "vix": {
-      "last": 25.05,
-      "chg_pct": 1.79,
-      "ma20": 24.27,
+      "last": 24.41,
+      "chg_pct": -0.81,
+      "ma20": 24.24,
       "spark": [
         15.18,
         15.67,
@@ -4322,7 +4327,7 @@
         26.23,
         23.25,
         24.61,
-        25.05
+        24.41
       ],
       "level": "경계"
     }
@@ -5188,9 +5193,15 @@
     },
     {
       "date": "2026-12-15",
-      "spy": 0.9321,
-      "qqq": 0.896,
-      "tqqq": 0.6264
+      "spy": null,
+      "qqq": null,
+      "tqqq": null
+    },
+    {
+      "date": "2026-12-16",
+      "spy": null,
+      "qqq": null,
+      "tqqq": null
     }
   ],
   "_holdings": [],

@@ -1,59 +1,50 @@
 {
-"_date": "2026-12-15",
-"_fired_names": [
-"Business Equipment & Supplies",
-"Communication Equipment",
-"Electronic Components",
-"Engineering & Construction",
-"Gold",
-"Semiconductors",
-"Silver",
-"Utilities - Independent Power Producers"
-],
+"_date": "2026-12-16",
+"_fired_names": [],
 "Utilities - Independent Power Producers": {
-"consecutive_days": 1,
+"consecutive_days": 0,
 "first_fired": "2026-12-15",
 "last_avg_pct": 1.64,
 "ever_fired": true
 },
 "Business Equipment & Supplies": {
-"consecutive_days": 4,
+"consecutive_days": 0,
 "first_fired": "2026-12-12",
 "last_avg_pct": 1.6,
 "ever_fired": true
 },
 "Silver": {
-"consecutive_days": 1,
+"consecutive_days": 0,
 "first_fired": "2026-12-15",
 "last_avg_pct": 1.13,
 "ever_fired": true
 },
 "Gold": {
-"consecutive_days": 1,
+"consecutive_days": 0,
 "first_fired": "2026-12-15",
 "last_avg_pct": 1.05,
 "ever_fired": true
 },
 "Semiconductors": {
-"consecutive_days": 4,
+"consecutive_days": 0,
 "first_fired": "2026-12-12",
 "last_avg_pct": 1.05,
 "ever_fired": true
 },
 "Electronic Components": {
-"consecutive_days": 1,
+"consecutive_days": 0,
 "first_fired": "2026-12-15",
 "last_avg_pct": 1.02,
 "ever_fired": true
 },
 "Communication Equipment": {
-"consecutive_days": 1,
+"consecutive_days": 0,
 "first_fired": "2026-12-15",
 "last_avg_pct": 0.91,
 "ever_fired": true
 },
 "Engineering & Construction": {
-"consecutive_days": 1,
+"consecutive_days": 0,
 "first_fired": "2026-12-15",
 "last_avg_pct": 0.54,
 "ever_fired": true
