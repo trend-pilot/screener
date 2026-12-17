@@ -1,6 +1,63 @@
 {
-"_date": "2026-12-16",
-"_fired_names": [],
+"_date": "2026-12-17",
+"_fired_names": [
+"Building Materials",
+"Diagnostics & Research",
+"Electronic Components",
+"Health Information Services",
+"Marine Shipping",
+"Metal Fabrication",
+"Semiconductors",
+"Tobacco"
+],
+"Metal Fabrication": {
+"consecutive_days": 1,
+"first_fired": "2026-12-17",
+"last_avg_pct": 10.4,
+"ever_fired": true
+},
+"Semiconductors": {
+"consecutive_days": 1,
+"first_fired": "2026-12-17",
+"last_avg_pct": 6.7,
+"ever_fired": true
+},
+"Tobacco": {
+"consecutive_days": 1,
+"first_fired": "2026-12-17",
+"last_avg_pct": 5.5,
+"ever_fired": true
+},
+"Electronic Components": {
+"consecutive_days": 1,
+"first_fired": "2026-12-17",
+"last_avg_pct": 4.2,
+"ever_fired": true
+},
+"Diagnostics & Research": {
+"consecutive_days": 1,
+"first_fired": "2026-12-17",
+"last_avg_pct": 3.88,
+"ever_fired": true
+},
+"Marine Shipping": {
+"consecutive_days": 1,
+"first_fired": "2026-12-17",
+"last_avg_pct": 3.3,
+"ever_fired": true
+},
+"Health Information Services": {
+"consecutive_days": 1,
+"first_fired": "2026-12-17",
+"last_avg_pct": 3.3,
+"ever_fired": true
+},
+"Building Materials": {
+"consecutive_days": 1,
+"first_fired": "2026-12-17",
+"last_avg_pct": 3.03,
+"ever_fired": true
+},
 "Utilities - Independent Power Producers": {
 "consecutive_days": 0,
 "first_fired": "2026-12-15",
@@ -23,18 +80,6 @@
 "consecutive_days": 0,
 "first_fired": "2026-12-15",
 "last_avg_pct": 1.05,
-"ever_fired": true
-},
-"Semiconductors": {
-"consecutive_days": 0,
-"first_fired": "2026-12-12",
-"last_avg_pct": 1.05,
-"ever_fired": true
-},
-"Electronic Components": {
-"consecutive_days": 0,
-"first_fired": "2026-12-15",
-"last_avg_pct": 1.02,
 "ever_fired": true
 },
 "Communication Equipment": {
@@ -169,12 +214,6 @@
 "last_avg_pct": 1.83,
 "ever_fired": true
 },
-"Marine Shipping": {
-"consecutive_days": 0,
-"first_fired": "2026-12-09",
-"last_avg_pct": 1.7,
-"ever_fired": true
-},
 "Oil & Gas Midstream": {
 "consecutive_days": 0,
 "first_fired": "2026-12-09",
@@ -223,12 +262,6 @@
 "last_avg_pct": 2.22,
 "ever_fired": true
 },
-"Tobacco": {
-"consecutive_days": 0,
-"first_fired": "2026-12-05",
-"last_avg_pct": 2.22,
-"ever_fired": true
-},
 "Recreational Vehicles": {
 "consecutive_days": 0,
 "first_fired": "2026-12-05",
@@ -251,12 +284,6 @@
 "consecutive_days": 0,
 "first_fired": "2026-12-03",
 "last_avg_pct": 3.66,
-"ever_fired": true
-},
-"Diagnostics & Research": {
-"consecutive_days": 0,
-"first_fired": "2026-12-01",
-"last_avg_pct": 3.22,
 "ever_fired": true
 },
 "Utilities - Renewable": {
@@ -577,12 +604,6 @@
 "last_avg_pct": 2.67,
 "ever_fired": true
 },
-"Health Information Services": {
-"consecutive_days": 0,
-"first_fired": "2026-10-29",
-"last_avg_pct": 4.95,
-"ever_fired": true
-},
 "Oil & Gas Equipment & Services": {
 "consecutive_days": 0,
 "first_fired": "2026-10-25",
@@ -665,12 +686,6 @@
 "consecutive_days": 0,
 "first_fired": "2026-10-04",
 "last_avg_pct": 3.33,
-"ever_fired": true
-},
-"Metal Fabrication": {
-"consecutive_days": 0,
-"first_fired": "2026-10-04",
-"last_avg_pct": 3.12,
 "ever_fired": true
 },
 "Rental & Leasing Services": {
