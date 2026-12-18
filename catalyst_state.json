@@ -1,59 +1,101 @@
 {
-"_date": "2026-12-17",
+"_date": "2026-12-18",
 "_fired_names": [
-"Building Materials",
-"Diagnostics & Research",
-"Electronic Components",
-"Health Information Services",
-"Marine Shipping",
-"Metal Fabrication",
+"Capital Markets",
+"Communication Equipment",
+"Insurance - Life",
+"Other Industrial Metals & Mining",
+"Pollution & Treatment Controls",
+"Semiconductor Equipment & Materials",
 "Semiconductors",
-"Tobacco"
+"Steel"
 ],
-"Metal Fabrication": {
+"Semiconductors": {
+"consecutive_days": 2,
+"first_fired": "2026-12-17",
+"last_avg_pct": 9.35,
+"ever_fired": true
+},
+"Insurance - Life": {
 "consecutive_days": 1,
+"first_fired": "2026-12-18",
+"last_avg_pct": 8.47,
+"ever_fired": true
+},
+"Semiconductor Equipment & Materials": {
+"consecutive_days": 1,
+"first_fired": "2026-12-18",
+"last_avg_pct": 7.55,
+"ever_fired": true
+},
+"Pollution & Treatment Controls": {
+"consecutive_days": 1,
+"first_fired": "2026-12-18",
+"last_avg_pct": 7.25,
+"ever_fired": true
+},
+"Communication Equipment": {
+"consecutive_days": 1,
+"first_fired": "2026-12-18",
+"last_avg_pct": 6.96,
+"ever_fired": true
+},
+"Capital Markets": {
+"consecutive_days": 1,
+"first_fired": "2026-12-18",
+"last_avg_pct": 6.65,
+"ever_fired": true
+},
+"Steel": {
+"consecutive_days": 1,
+"first_fired": "2026-12-18",
+"last_avg_pct": 6.1,
+"ever_fired": true
+},
+"Other Industrial Metals & Mining": {
+"consecutive_days": 1,
+"first_fired": "2026-12-18",
+"last_avg_pct": 5.65,
+"ever_fired": true
+},
+"Metal Fabrication": {
+"consecutive_days": 0,
 "first_fired": "2026-12-17",
 "last_avg_pct": 10.4,
 "ever_fired": true
 },
-"Semiconductors": {
-"consecutive_days": 1,
-"first_fired": "2026-12-17",
-"last_avg_pct": 6.7,
-"ever_fired": true
-},
 "Tobacco": {
-"consecutive_days": 1,
+"consecutive_days": 0,
 "first_fired": "2026-12-17",
 "last_avg_pct": 5.5,
 "ever_fired": true
 },
 "Electronic Components": {
-"consecutive_days": 1,
+"consecutive_days": 0,
 "first_fired": "2026-12-17",
 "last_avg_pct": 4.2,
 "ever_fired": true
 },
 "Diagnostics & Research": {
-"consecutive_days": 1,
+"consecutive_days": 0,
 "first_fired": "2026-12-17",
 "last_avg_pct": 3.88,
 "ever_fired": true
 },
 "Marine Shipping": {
-"consecutive_days": 1,
+"consecutive_days": 0,
 "first_fired": "2026-12-17",
 "last_avg_pct": 3.3,
 "ever_fired": true
 },
 "Health Information Services": {
-"consecutive_days": 1,
+"consecutive_days": 0,
 "first_fired": "2026-12-17",
 "last_avg_pct": 3.3,
 "ever_fired": true
 },
 "Building Materials": {
-"consecutive_days": 1,
+"consecutive_days": 0,
 "first_fired": "2026-12-17",
 "last_avg_pct": 3.03,
 "ever_fired": true
@@ -82,12 +124,6 @@
 "last_avg_pct": 1.05,
 "ever_fired": true
 },
-"Communication Equipment": {
-"consecutive_days": 0,
-"first_fired": "2026-12-15",
-"last_avg_pct": 0.91,
-"ever_fired": true
-},
 "Engineering & Construction": {
 "consecutive_days": 0,
 "first_fired": "2026-12-15",
@@ -104,12 +140,6 @@
 "consecutive_days": 0,
 "first_fired": "2026-12-12",
 "last_avg_pct": 4.17,
-"ever_fired": true
-},
-"Semiconductor Equipment & Materials": {
-"consecutive_days": 0,
-"first_fired": "2026-12-12",
-"last_avg_pct": 3.47,
 "ever_fired": true
 },
 "Auto Manufacturers": {
@@ -176,12 +206,6 @@
 "consecutive_days": 0,
 "first_fired": "2026-12-10",
 "last_avg_pct": 3.58,
-"ever_fired": true
-},
-"Other Industrial Metals & Mining": {
-"consecutive_days": 0,
-"first_fired": "2026-12-10",
-"last_avg_pct": 3.4,
 "ever_fired": true
 },
 "Financial Conglomerates": {
@@ -520,12 +544,6 @@
 "last_avg_pct": 10.4,
 "ever_fired": true
 },
-"Pollution & Treatment Controls": {
-"consecutive_days": 0,
-"first_fired": "2026-11-08",
-"last_avg_pct": 7.72,
-"ever_fired": true
-},
 "Aerospace & Defense": {
 "consecutive_days": 0,
 "first_fired": "2026-11-08",
@@ -554,12 +572,6 @@
 "consecutive_days": 0,
 "first_fired": "2026-11-05",
 "last_avg_pct": 2.35,
-"ever_fired": true
-},
-"Insurance - Life": {
-"consecutive_days": 0,
-"first_fired": "2026-11-05",
-"last_avg_pct": 2.23,
 "ever_fired": true
 },
 "Banks - Regional": {
@@ -670,12 +682,6 @@
 "last_avg_pct": 1.52,
 "ever_fired": true
 },
-"Steel": {
-"consecutive_days": 0,
-"first_fired": "2026-10-10",
-"last_avg_pct": 2.57,
-"ever_fired": true
-},
 "Personal Services": {
 "consecutive_days": 0,
 "first_fired": "2026-10-08",
@@ -716,12 +722,6 @@
 "consecutive_days": 0,
 "first_fired": "2026-09-24",
 "last_avg_pct": 5.4,
-"ever_fired": true
-},
-"Capital Markets": {
-"consecutive_days": 0,
-"first_fired": "2026-09-19",
-"last_avg_pct": 4.04,
 "ever_fired": true
 },
 "Financial Data & Stock Exchanges": {
