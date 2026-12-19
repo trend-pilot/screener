@@ -142,7 +142,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-18T01:37:45"
+    "fetched_at": "2026-12-19T01:30:29"
   },
   "NAMSW": {
     "sector": "",
@@ -341,7 +341,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-18T01:37:25"
+    "fetched_at": "2026-12-19T01:30:15"
   },
   "CRVS": {
     "sector": "Healthcare",
@@ -557,7 +557,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-18T01:37:52"
+    "fetched_at": "2026-12-19T01:30:16"
   },
   "VTV": {
     "sector": "",
@@ -638,7 +638,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-18T01:37:38"
+    "fetched_at": "2026-12-19T01:30:00"
   },
   "ACWX": {
     "sector": "",
@@ -1226,9 +1226,8 @@
   "FISV": {
     "sector": "",
     "industry": "",
-    "marketCap": 0,
-    "error": "Too Many Requests. Rate limited. Try after a while.",
-    "fetched_at": "2026-12-18T01:38:18"
+    "marketCap": 26054377472,
+    "fetched_at": "2026-12-19T01:30:08"
   },
   "XLE": {
     "sector": "",
@@ -1794,7 +1793,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-18T01:37:59"
+    "fetched_at": "2026-12-19T01:30:21"
   },
   "NVMI": {
     "sector": "Technology",
@@ -1866,8 +1865,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "error": "Too Many Requests. Rate limited. Try after a while.",
-    "fetched_at": "2026-12-18T01:38:11"
+    "fetched_at": "2026-12-19T01:30:09"
   },
   "AMAL": {
     "sector": "Financial Services",
@@ -2794,8 +2792,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "error": "Too Many Requests. Rate limited. Try after a while.",
-    "fetched_at": "2026-12-18T01:38:11"
+    "fetched_at": "2026-12-19T01:30:15"
   },
   "METC": {
     "sector": "Basic Materials",
@@ -3867,8 +3864,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "error": "Too Many Requests. Rate limited. Try after a while.",
-    "fetched_at": "2026-12-18T01:38:19"
+    "fetched_at": "2026-12-19T01:29:58"
   },
   "IMCR": {
     "sector": "Healthcare",
@@ -3970,8 +3966,8 @@
   "KYTX": {
     "sector": "Healthcare",
     "industry": "Biotechnology",
-    "marketCap": 350652320,
-    "fetched_at": "2026-11-01T01:00:07"
+    "marketCap": 370480736,
+    "fetched_at": "2026-12-19T01:30:04"
   },
   "RILYL": {
     "sector": "Financial Services",
@@ -4464,7 +4460,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-18T01:37:36"
+    "fetched_at": "2026-12-19T01:30:22"
   },
   "NTRSO": {
     "sector": "Financial Services",
@@ -4680,8 +4676,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "error": "Too Many Requests. Rate limited. Try after a while.",
-    "fetched_at": "2026-12-18T01:38:23"
+    "fetched_at": "2026-12-19T01:29:59"
   },
   "OXLCP": {
     "sector": "Financial Services",
@@ -4735,8 +4730,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "error": "Too Many Requests. Rate limited. Try after a while.",
-    "fetched_at": "2026-12-18T01:38:16"
+    "fetched_at": "2026-12-19T01:30:01"
   },
   "AUR": {
     "sector": "Consumer Cyclical",
@@ -5604,7 +5598,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-18T01:38:10"
+    "fetched_at": "2026-12-19T01:29:54"
   },
   "VOD": {
     "sector": "Communication Services",
@@ -5886,7 +5880,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-18T01:37:32"
+    "fetched_at": "2026-12-19T01:30:25"
   },
   "FULTP": {
     "sector": "Financial Services",
@@ -6692,7 +6686,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-18T01:38:05"
+    "fetched_at": "2026-12-19T01:29:53"
   },
   "ALMS": {
     "sector": "Healthcare",
@@ -6818,7 +6812,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-18T01:37:51"
+    "fetched_at": "2026-12-19T01:29:52"
   },
   "SMMT": {
     "sector": "Healthcare",
@@ -6860,7 +6854,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-18T01:37:55"
+    "fetched_at": "2026-12-19T01:30:20"
   },
   "LNTH": {
     "sector": "Healthcare",
@@ -6872,8 +6866,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "error": "Too Many Requests. Rate limited. Try after a while.",
-    "fetched_at": "2026-12-18T01:38:22"
+    "fetched_at": "2026-12-19T01:30:11"
   },
   "SLN": {
     "sector": "Healthcare",
@@ -7921,8 +7914,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "error": "Too Many Requests. Rate limited. Try after a while.",
-    "fetched_at": "2026-12-18T01:38:11"
+    "fetched_at": "2026-12-19T01:30:23"
   },
   "CDZIP": {
     "sector": "Utilities",
@@ -8024,8 +8016,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "error": "Too Many Requests. Rate limited. Try after a while.",
-    "fetched_at": "2026-12-18T01:38:11"
+    "fetched_at": "2026-12-19T01:29:58"
   },
   "BCAL": {
     "sector": "Financial Services",
@@ -8140,8 +8131,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "error": "Too Many Requests. Rate limited. Try after a while.",
-    "fetched_at": "2026-12-18T01:38:14"
+    "fetched_at": "2026-12-19T01:30:23"
   },
   "ALGT": {
     "sector": "Industrials",
@@ -8184,7 +8174,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-18T01:37:27"
+    "fetched_at": "2026-12-19T01:30:30"
   },
   "RIGL": {
     "sector": "Healthcare",
@@ -8520,8 +8510,8 @@
   "CTKB": {
     "sector": "Healthcare",
     "industry": "Medical Devices",
-    "marketCap": 745468608,
-    "fetched_at": "2026-11-18T03:37:58"
+    "marketCap": 881483904,
+    "fetched_at": "2026-12-19T01:30:07"
   },
   "BL": {
     "sector": "Technology",
@@ -8599,8 +8589,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "error": "Too Many Requests. Rate limited. Try after a while.",
-    "fetched_at": "2026-12-18T01:38:13"
+    "fetched_at": "2026-12-19T01:30:21"
   },
   "CTMX": {
     "sector": "Healthcare",
@@ -8955,8 +8944,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "error": "Too Many Requests. Rate limited. Try after a while.",
-    "fetched_at": "2026-12-18T01:38:23"
+    "fetched_at": "2026-12-19T01:30:21"
   },
   "TREE": {
     "sector": "Financial Services",
@@ -9101,7 +9089,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-18T01:37:41"
+    "fetched_at": "2026-12-19T01:30:03"
   },
   "USO": {
     "sector": "",
@@ -9426,7 +9414,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-18T01:37:28"
+    "fetched_at": "2026-12-19T01:30:18"
   },
   "TWST": {
     "sector": "Healthcare",
@@ -9794,8 +9782,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "error": "Too Many Requests. Rate limited. Try after a while.",
-    "fetched_at": "2026-12-18T01:38:11"
+    "fetched_at": "2026-12-19T01:30:12"
   },
   "ULH": {
     "sector": "Industrials",
@@ -9909,7 +9896,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-18T01:38:05"
+    "fetched_at": "2026-12-19T01:30:15"
   },
   "ALCO": {
     "sector": "Consumer Defensive",
@@ -9930,11 +9917,10 @@
     "fetched_at": "2026-12-04T11:27:44"
   },
   "FBYD": {
-    "sector": "",
-    "industry": "",
-    "marketCap": 0,
-    "error": "Too Many Requests. Rate limited. Try after a while.",
-    "fetched_at": "2026-12-18T01:38:23"
+    "sector": "Industrials",
+    "industry": "Conglomerates",
+    "marketCap": 370677408,
+    "fetched_at": "2026-12-19T01:29:55"
   },
   "IRWD": {
     "sector": "Healthcare",
@@ -10114,8 +10100,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "error": "Too Many Requests. Rate limited. Try after a while.",
-    "fetched_at": "2026-12-18T01:38:14"
+    "fetched_at": "2026-12-19T01:30:04"
   },
   "MKSI": {
     "sector": "Technology",
@@ -10478,8 +10463,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "error": "Too Many Requests. Rate limited. Try after a while.",
-    "fetched_at": "2026-12-18T01:38:21"
+    "fetched_at": "2026-12-19T01:30:09"
   },
   "GLIBK": {
     "sector": "Communication Services",
@@ -10677,8 +10661,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "error": "Too Many Requests. Rate limited. Try after a while.",
-    "fetched_at": "2026-12-18T01:38:12"
+    "fetched_at": "2026-12-19T01:30:17"
   },
   "NBTX": {
     "sector": "Healthcare",
@@ -10714,8 +10697,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "error": "Too Many Requests. Rate limited. Try after a while.",
-    "fetched_at": "2026-12-18T01:38:17"
+    "fetched_at": "2026-12-19T01:29:51"
   },
   "JD": {
     "sector": "Consumer Cyclical",
@@ -11186,8 +11168,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "error": "Too Many Requests. Rate limited. Try after a while.",
-    "fetched_at": "2026-12-18T01:38:19"
+    "fetched_at": "2026-12-19T01:30:07"
   },
   "AMZN": {
     "sector": "Consumer Cyclical",
@@ -11674,8 +11655,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "error": "Too Many Requests. Rate limited. Try after a while.",
-    "fetched_at": "2026-12-18T01:38:13"
+    "fetched_at": "2026-12-19T01:30:26"
   },
   "GTERA": {
     "sector": "Financial Services",
@@ -11717,7 +11697,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-18T01:38:04"
+    "fetched_at": "2026-12-19T01:29:55"
   },
   "BACC": {
     "sector": "Financial Services",
@@ -11729,21 +11709,19 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "error": "Too Many Requests. Rate limited. Try after a while.",
-    "fetched_at": "2026-12-18T01:38:20"
+    "fetched_at": "2026-12-19T01:29:55"
   },
   "TMUSI": {
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "error": "Too Many Requests. Rate limited. Try after a while.",
-    "fetched_at": "2026-12-18T01:38:20"
+    "fetched_at": "2026-12-19T01:30:06"
   },
   "TMUSZ": {
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-18T01:38:09"
+    "fetched_at": "2026-12-19T01:30:10"
   },
   "FLY": {
     "sector": "Industrials",
@@ -11785,7 +11763,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-18T01:37:57"
+    "fetched_at": "2026-12-19T01:30:10"
   },
   "HVMCU": {
     "sector": "Financial Services",
@@ -11959,8 +11937,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "error": "Too Many Requests. Rate limited. Try after a while.",
-    "fetched_at": "2026-12-18T01:38:18"
+    "fetched_at": "2026-12-19T01:29:53"
   },
   "LGN": {
     "sector": "Industrials",
@@ -12248,7 +12225,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-18T01:38:01"
+    "fetched_at": "2026-12-19T01:30:01"
   },
   "TJX": {
     "sector": "Consumer Cyclical",
@@ -12470,7 +12447,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-18T01:37:42"
+    "fetched_at": "2026-12-19T01:30:18"
   },
   "CNO": {
     "sector": "Financial Services",
@@ -12506,8 +12483,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "error": "Too Many Requests. Rate limited. Try after a while.",
-    "fetched_at": "2026-12-18T01:38:14"
+    "fetched_at": "2026-12-19T01:30:09"
   },
   "ESRT": {
     "sector": "Real Estate",
@@ -12519,7 +12495,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-18T01:37:54"
+    "fetched_at": "2026-12-19T01:30:27"
   },
   "QGEN": {
     "sector": "Healthcare",
@@ -12567,7 +12543,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-18T01:37:31"
+    "fetched_at": "2026-12-19T01:30:06"
   },
   "FFC": {
     "sector": "Financial Services",
@@ -12807,8 +12783,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "error": "Too Many Requests. Rate limited. Try after a while.",
-    "fetched_at": "2026-12-18T01:38:20"
+    "fetched_at": "2026-12-19T01:30:14"
   },
   "NC": {
     "sector": "Energy",
@@ -12892,8 +12867,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "error": "Too Many Requests. Rate limited. Try after a while.",
-    "fetched_at": "2026-12-18T01:38:16"
+    "fetched_at": "2026-12-19T01:30:13"
   },
   "KEN": {
     "sector": "Utilities",
@@ -13007,8 +12981,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "error": "Too Many Requests. Rate limited. Try after a while.",
-    "fetched_at": "2026-12-18T01:38:21"
+    "fetched_at": "2026-12-19T01:30:06"
   },
   "VTMX": {
     "sector": "Real Estate",
@@ -13362,8 +13335,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "error": "Too Many Requests. Rate limited. Try after a while.",
-    "fetched_at": "2026-12-18T01:38:15"
+    "fetched_at": "2026-12-19T01:29:59"
   },
   "MCY": {
     "sector": "Financial Services",
@@ -13525,7 +13497,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-18T01:38:01"
+    "fetched_at": "2026-12-19T01:30:14"
   },
   "CNC": {
     "sector": "Healthcare",
@@ -13645,7 +13617,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-18T01:37:44"
+    "fetched_at": "2026-12-19T01:30:28"
   },
   "TS": {
     "sector": "Energy",
@@ -13717,7 +13689,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-18T01:37:47"
+    "fetched_at": "2026-12-19T01:30:10"
   },
   "KVYO": {
     "sector": "Technology",
@@ -13729,7 +13701,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-18T01:37:30"
+    "fetched_at": "2026-12-19T01:29:59"
   },
   "VTR": {
     "sector": "Real Estate",
@@ -13813,7 +13785,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-18T01:37:58"
+    "fetched_at": "2026-12-19T01:30:21"
   },
   "CTO": {
     "sector": "Real Estate",
@@ -13975,7 +13947,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-18T01:37:50"
+    "fetched_at": "2026-12-19T01:30:20"
   },
   "BRSP": {
     "sector": "Real Estate",
@@ -14239,8 +14211,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "error": "Too Many Requests. Rate limited. Try after a while.",
-    "fetched_at": "2026-12-18T01:38:15"
+    "fetched_at": "2026-12-19T01:29:59"
   },
   "TFII": {
     "sector": "Industrials",
@@ -14546,7 +14517,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-18T01:37:43"
+    "fetched_at": "2026-12-19T01:30:28"
   },
   "AVNT": {
     "sector": "Basic Materials",
@@ -14624,7 +14595,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-18T01:37:51"
+    "fetched_at": "2026-12-19T01:30:02"
   },
   "CBAN": {
     "sector": "Financial Services",
@@ -14787,7 +14758,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-18T01:37:59"
+    "fetched_at": "2026-12-19T01:30:25"
   },
   "FTW": {
     "sector": "Energy",
@@ -14968,8 +14939,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "error": "Too Many Requests. Rate limited. Try after a while.",
-    "fetched_at": "2026-12-18T01:38:14"
+    "fetched_at": "2026-12-19T01:30:23"
   },
   "UCB": {
     "sector": "Financial Services",
@@ -15029,8 +14999,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "error": "Too Many Requests. Rate limited. Try after a while.",
-    "fetched_at": "2026-12-18T01:38:19"
+    "fetched_at": "2026-12-19T01:29:57"
   },
   "RCUS": {
     "sector": "Healthcare",
@@ -15144,8 +15113,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "error": "Too Many Requests. Rate limited. Try after a while.",
-    "fetched_at": "2026-12-18T01:38:23"
+    "fetched_at": "2026-12-19T01:29:53"
   },
   "BMEZ": {
     "sector": "Financial Services",
@@ -15163,7 +15131,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-18T01:38:07"
+    "fetched_at": "2026-12-19T01:30:05"
   },
   "SRE": {
     "sector": "Utilities",
@@ -15271,7 +15239,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-18T01:37:40"
+    "fetched_at": "2026-12-19T01:30:27"
   },
   "RDW": {
     "sector": "Industrials",
@@ -15313,8 +15281,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "error": "Too Many Requests. Rate limited. Try after a while.",
-    "fetched_at": "2026-12-18T01:38:14"
+    "fetched_at": "2026-12-19T01:30:29"
   },
   "FPF": {
     "sector": "Financial Services",
@@ -15374,7 +15341,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-18T01:37:50"
+    "fetched_at": "2026-12-19T01:30:04"
   },
   "YEXT": {
     "sector": "Technology",
@@ -15896,8 +15863,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "error": "Too Many Requests. Rate limited. Try after a while.",
-    "fetched_at": "2026-12-18T01:38:12"
+    "fetched_at": "2026-12-19T01:30:30"
   },
   "OMC": {
     "sector": "Communication Services",
@@ -15969,8 +15935,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "error": "Too Many Requests. Rate limited. Try after a while.",
-    "fetched_at": "2026-12-18T01:38:19"
+    "fetched_at": "2026-12-19T01:30:01"
   },
   "TKC": {
     "sector": "Communication Services",
@@ -15982,7 +15947,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-18T01:37:30"
+    "fetched_at": "2026-12-19T01:30:11"
   },
   "ETO": {
     "sector": "Financial Services",
@@ -16012,7 +15977,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-18T01:37:26"
+    "fetched_at": "2026-12-19T01:29:54"
   },
   "DIS": {
     "sector": "Communication Services",
@@ -16084,15 +16049,13 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "error": "Too Many Requests. Rate limited. Try after a while.",
-    "fetched_at": "2026-12-18T01:38:11"
+    "fetched_at": "2026-12-19T01:30:26"
   },
   "JBK": {
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "error": "Too Many Requests. Rate limited. Try after a while.",
-    "fetched_at": "2026-12-18T01:38:17"
+    "fetched_at": "2026-12-19T01:30:30"
   },
   "AIG": {
     "sector": "Financial Services",
@@ -16170,7 +16133,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-18T01:37:47"
+    "fetched_at": "2026-12-19T01:30:09"
   },
   "RH": {
     "sector": "Consumer Cyclical",
@@ -16218,8 +16181,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "error": "Too Many Requests. Rate limited. Try after a while.",
-    "fetched_at": "2026-12-18T01:38:17"
+    "fetched_at": "2026-12-19T01:30:15"
   },
   "BUI": {
     "sector": "Financial Services",
@@ -16369,8 +16331,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "error": "Too Many Requests. Rate limited. Try after a while.",
-    "fetched_at": "2026-12-18T01:38:21"
+    "fetched_at": "2026-12-19T01:30:20"
   },
   "NEM": {
     "sector": "Basic Materials",
@@ -16580,8 +16541,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "error": "Too Many Requests. Rate limited. Try after a while.",
-    "fetched_at": "2026-12-18T01:38:23"
+    "fetched_at": "2026-12-19T01:30:20"
   },
   "SNDA": {
     "sector": "Healthcare",
@@ -16623,8 +16583,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "error": "Too Many Requests. Rate limited. Try after a while.",
-    "fetched_at": "2026-12-18T01:38:11"
+    "fetched_at": "2026-12-19T01:30:02"
   },
   "ADX": {
     "sector": "Financial Services",
@@ -16660,7 +16619,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-18T01:37:39"
+    "fetched_at": "2026-12-19T01:30:22"
   },
   "NPK": {
     "sector": "Industrials",
@@ -16696,7 +16655,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-18T01:37:36"
+    "fetched_at": "2026-12-19T01:30:12"
   },
   "HG": {
     "sector": "Financial Services",
@@ -16756,8 +16715,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "error": "Too Many Requests. Rate limited. Try after a while.",
-    "fetched_at": "2026-12-18T01:38:19"
+    "fetched_at": "2026-12-19T01:30:22"
   },
   "CURB": {
     "sector": "Real Estate",
@@ -16949,8 +16907,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "error": "Too Many Requests. Rate limited. Try after a while.",
-    "fetched_at": "2026-12-18T01:38:16"
+    "fetched_at": "2026-12-19T01:30:14"
   },
   "BBAR": {
     "sector": "Financial Services",
@@ -16962,14 +16919,13 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-18T01:37:55"
+    "fetched_at": "2026-12-19T01:30:19"
   },
   "CIMP": {
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "error": "Too Many Requests. Rate limited. Try after a while.",
-    "fetched_at": "2026-12-18T01:38:18"
+    "fetched_at": "2026-12-19T01:30:03"
   },
   "CDP": {
     "sector": "Real Estate",
@@ -17005,7 +16961,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-18T01:38:03"
+    "fetched_at": "2026-12-19T01:29:55"
   },
   "CRH": {
     "sector": "Basic Materials",
@@ -17137,7 +17093,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-18T01:37:43"
+    "fetched_at": "2026-12-19T01:30:27"
   },
   "APG": {
     "sector": "Industrials",
@@ -17173,8 +17129,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "error": "Too Many Requests. Rate limited. Try after a while.",
-    "fetched_at": "2026-12-18T01:38:19"
+    "fetched_at": "2026-12-19T01:30:00"
   },
   "TDW": {
     "sector": "Energy",
@@ -17378,8 +17333,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "error": "Too Many Requests. Rate limited. Try after a while.",
-    "fetched_at": "2026-12-18T01:38:14"
+    "fetched_at": "2026-12-19T01:30:14"
   },
   "ARX": {
     "sector": "Financial Services",
@@ -17391,8 +17345,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "error": "Too Many Requests. Rate limited. Try after a while.",
-    "fetched_at": "2026-12-18T01:38:16"
+    "fetched_at": "2026-12-19T01:30:19"
   },
   "TNC": {
     "sector": "Industrials",
@@ -17404,7 +17357,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-18T01:37:56"
+    "fetched_at": "2026-12-19T01:29:57"
   },
   "ONTO": {
     "sector": "Technology",
@@ -17548,8 +17501,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "error": "Too Many Requests. Rate limited. Try after a while.",
-    "fetched_at": "2026-12-18T01:38:16"
+    "fetched_at": "2026-12-19T01:30:17"
   },
   "OBE": {
     "sector": "Energy",
@@ -17573,8 +17525,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "error": "Too Many Requests. Rate limited. Try after a while.",
-    "fetched_at": "2026-12-18T01:38:20"
+    "fetched_at": "2026-12-19T01:29:54"
   },
   "CVI": {
     "sector": "Energy",
@@ -17586,8 +17537,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "error": "Too Many Requests. Rate limited. Try after a while.",
-    "fetched_at": "2026-12-18T01:38:11"
+    "fetched_at": "2026-12-19T01:30:17"
   },
   "VIST": {
     "sector": "Energy",
@@ -17701,8 +17651,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "error": "Too Many Requests. Rate limited. Try after a while.",
-    "fetched_at": "2026-12-18T01:38:13"
+    "fetched_at": "2026-12-19T01:30:16"
   },
   "RMD": {
     "sector": "Healthcare",
@@ -17900,8 +17849,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "error": "Too Many Requests. Rate limited. Try after a while.",
-    "fetched_at": "2026-12-18T01:38:16"
+    "fetched_at": "2026-12-19T01:29:57"
   },
   "KEX": {
     "sector": "Industrials",
@@ -18033,8 +17981,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "error": "Too Many Requests. Rate limited. Try after a while.",
-    "fetched_at": "2026-12-18T01:38:15"
+    "fetched_at": "2026-12-19T01:30:13"
   },
   "MLM": {
     "sector": "Basic Materials",
@@ -18076,8 +18023,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "error": "Too Many Requests. Rate limited. Try after a while.",
-    "fetched_at": "2026-12-18T01:38:23"
+    "fetched_at": "2026-12-19T01:30:24"
   },
   "U": {
     "sector": "Technology",
@@ -18455,8 +18401,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "error": "Too Many Requests. Rate limited. Try after a while.",
-    "fetched_at": "2026-12-18T01:38:12"
+    "fetched_at": "2026-12-19T01:30:06"
   },
   "WT": {
     "sector": "Financial Services",
@@ -18486,8 +18431,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "error": "Too Many Requests. Rate limited. Try after a while.",
-    "fetched_at": "2026-12-18T01:38:13"
+    "fetched_at": "2026-12-19T01:29:58"
   },
   "WY": {
     "sector": "Real Estate",
@@ -18589,7 +18533,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-18T01:38:05"
+    "fetched_at": "2026-12-19T01:30:27"
   },
   "CCK": {
     "sector": "Consumer Cyclical",
@@ -18805,7 +18749,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-18T01:38:08"
+    "fetched_at": "2026-12-19T01:30:13"
   },
   "VNO": {
     "sector": "Real Estate",
@@ -18829,8 +18773,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "error": "Too Many Requests. Rate limited. Try after a while.",
-    "fetched_at": "2026-12-18T01:38:14"
+    "fetched_at": "2026-12-19T01:30:13"
   },
   "HPP": {
     "sector": "Real Estate",
@@ -18842,7 +18785,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-18T01:38:02"
+    "fetched_at": "2026-12-19T01:30:24"
   },
   "CL": {
     "sector": "Consumer Defensive",
@@ -18878,7 +18821,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-18T01:37:38"
+    "fetched_at": "2026-12-19T01:29:56"
   },
   "EXK": {
     "sector": "Basic Materials",
@@ -19082,8 +19025,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "error": "Too Many Requests. Rate limited. Try after a while.",
-    "fetched_at": "2026-12-18T01:38:21"
+    "fetched_at": "2026-12-19T01:30:28"
   },
   "NYT": {
     "sector": "Communication Services",
@@ -19281,8 +19223,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "error": "Too Many Requests. Rate limited. Try after a while.",
-    "fetched_at": "2026-12-18T01:38:17"
+    "fetched_at": "2026-12-19T01:29:56"
   },
   "UNM": {
     "sector": "Financial Services",
@@ -19342,8 +19283,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "error": "Too Many Requests. Rate limited. Try after a while.",
-    "fetched_at": "2026-12-18T01:38:15"
+    "fetched_at": "2026-12-19T01:29:55"
   },
   "FRA": {
     "sector": "Financial Services",
@@ -19403,8 +19343,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "error": "Too Many Requests. Rate limited. Try after a while.",
-    "fetched_at": "2026-12-18T01:38:21"
+    "fetched_at": "2026-12-19T01:30:05"
   },
   "ITW": {
     "sector": "Industrials",
@@ -19428,8 +19367,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "error": "Too Many Requests. Rate limited. Try after a while.",
-    "fetched_at": "2026-12-18T01:38:11"
+    "fetched_at": "2026-12-19T01:30:16"
   },
   "ONIT": {
     "sector": "Financial Services",
@@ -19453,7 +19391,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-18T01:37:44"
+    "fetched_at": "2026-12-19T01:30:08"
   },
   "IEX": {
     "sector": "Industrials",
@@ -19879,8 +19817,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "error": "Too Many Requests. Rate limited. Try after a while.",
-    "fetched_at": "2026-12-18T01:38:22"
+    "fetched_at": "2026-12-19T01:30:12"
   },
   "TDAY": {
     "sector": "Communication Services",
@@ -20042,7 +19979,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-18T01:37:46"
+    "fetched_at": "2026-12-19T01:30:08"
   },
   "OXY": {
     "sector": "Energy",
@@ -20156,8 +20093,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "error": "Too Many Requests. Rate limited. Try after a while.",
-    "fetched_at": "2026-12-18T01:38:23"
+    "fetched_at": "2026-12-19T01:30:19"
   },
   "GME": {
     "sector": "Consumer Cyclical",
@@ -20355,8 +20291,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "error": "Too Many Requests. Rate limited. Try after a while.",
-    "fetched_at": "2026-12-18T01:38:22"
+    "fetched_at": "2026-12-19T01:30:29"
   },
   "SE": {
     "sector": "Consumer Cyclical",
@@ -20368,7 +20303,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-18T01:37:26"
+    "fetched_at": "2026-12-19T01:30:02"
   },
   "CNM": {
     "sector": "Industrials",
@@ -20392,7 +20327,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-18T01:37:37"
+    "fetched_at": "2026-12-19T01:30:04"
   },
   "UA": {
     "sector": "Consumer Cyclical",
@@ -20656,7 +20591,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-18T01:38:06"
+    "fetched_at": "2026-12-19T01:30:03"
   },
   "SAM": {
     "sector": "Consumer Defensive",
@@ -21406,8 +21341,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "error": "Too Many Requests. Rate limited. Try after a while.",
-    "fetched_at": "2026-12-18T01:38:15"
+    "fetched_at": "2026-12-19T01:30:28"
   },
   "VMO": {
     "sector": "Financial Services",
@@ -21503,7 +21437,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-18T01:37:57"
+    "fetched_at": "2026-12-19T01:30:12"
   },
   "ORN": {
     "sector": "Industrials",
@@ -21575,7 +21509,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-18T01:37:43"
+    "fetched_at": "2026-12-19T01:30:02"
   },
   "IAG": {
     "sector": "Basic Materials",
@@ -21737,7 +21671,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-18T01:37:29"
+    "fetched_at": "2026-12-19T01:29:52"
   },
   "KTF": {
     "sector": "Financial Services",
@@ -22067,8 +22001,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "error": "Too Many Requests. Rate limited. Try after a while.",
-    "fetched_at": "2026-12-18T01:38:12"
+    "fetched_at": "2026-12-19T01:30:11"
   },
   "AYI": {
     "sector": "Industrials",
@@ -22104,8 +22037,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "error": "Too Many Requests. Rate limited. Try after a while.",
-    "fetched_at": "2026-12-18T01:38:23"
+    "fetched_at": "2026-12-19T01:30:15"
   },
   "ELV": {
     "sector": "Healthcare",
@@ -22237,8 +22169,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "error": "Too Many Requests. Rate limited. Try after a while.",
-    "fetched_at": "2026-12-18T01:38:19"
+    "fetched_at": "2026-12-19T01:29:53"
   },
   "OTF": {
     "sector": "Financial Services",
@@ -22376,7 +22307,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-18T01:37:35"
+    "fetched_at": "2026-12-19T01:29:57"
   },
   "DCO": {
     "sector": "Industrials",
@@ -22514,8 +22445,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "error": "Too Many Requests. Rate limited. Try after a while.",
-    "fetched_at": "2026-12-18T01:38:19"
+    "fetched_at": "2026-12-19T01:30:02"
   },
   "KWR": {
     "sector": "Basic Materials",
@@ -22671,7 +22601,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-18T01:37:37"
+    "fetched_at": "2026-12-19T01:30:18"
   },
   "CTRE": {
     "sector": "Real Estate",
@@ -22743,7 +22673,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-18T01:38:03"
+    "fetched_at": "2026-12-19T01:30:25"
   },
   "PUMP": {
     "sector": "Energy",
@@ -23013,14 +22943,13 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "error": "Too Many Requests. Rate limited. Try after a while.",
-    "fetched_at": "2026-12-18T01:38:13"
+    "fetched_at": "2026-12-19T01:30:26"
   },
   "PMTU": {
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-18T01:37:31"
+    "fetched_at": "2026-12-19T01:29:51"
   },
   "GFI": {
     "sector": "Basic Materials",
@@ -23032,7 +22961,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-18T01:37:28"
+    "fetched_at": "2026-12-19T01:30:05"
   },
   "HOV": {
     "sector": "Consumer Cyclical",
@@ -23140,7 +23069,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-18T01:37:47"
+    "fetched_at": "2026-12-19T01:30:00"
   },
   "PKG": {
     "sector": "Consumer Cyclical",
@@ -23158,7 +23087,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-18T01:37:48"
+    "fetched_at": "2026-12-19T01:29:56"
   },
   "ESTC": {
     "sector": "Technology",
@@ -23326,7 +23255,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-18T01:38:10"
+    "fetched_at": "2026-12-19T01:30:03"
   },
   "JENA": {
     "sector": "Financial Services",
@@ -23386,7 +23315,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-18T01:37:53"
+    "fetched_at": "2026-12-19T01:30:10"
   },
   "BNL": {
     "sector": "Real Estate",
@@ -23452,8 +23381,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "error": "Too Many Requests. Rate limited. Try after a while.",
-    "fetched_at": "2026-12-18T01:38:22"
+    "fetched_at": "2026-12-19T01:30:00"
   },
   "ARCO": {
     "sector": "Consumer Cyclical",
@@ -23555,8 +23483,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "error": "Too Many Requests. Rate limited. Try after a while.",
-    "fetched_at": "2026-12-18T01:38:17"
+    "fetched_at": "2026-12-19T01:30:08"
   },
   "DT": {
     "sector": "Technology",
@@ -23682,7 +23609,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-18T01:37:33"
+    "fetched_at": "2026-12-19T01:29:54"
   },
   "THG": {
     "sector": "Financial Services",
@@ -23712,7 +23639,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-18T01:37:51"
+    "fetched_at": "2026-12-19T01:30:19"
   },
   "ACHR": {
     "sector": "Industrials",
@@ -23778,7 +23705,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-18T01:37:49"
+    "fetched_at": "2026-12-19T01:30:24"
   },
   "AMBP": {
     "sector": "Consumer Cyclical",
@@ -23796,8 +23723,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "error": "Too Many Requests. Rate limited. Try after a while.",
-    "fetched_at": "2026-12-18T01:38:20"
+    "fetched_at": "2026-12-19T01:30:24"
   },
   "PXED": {
     "sector": "Consumer Defensive",
@@ -23827,8 +23753,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "error": "Too Many Requests. Rate limited. Try after a while.",
-    "fetched_at": "2026-12-18T01:38:18"
+    "fetched_at": "2026-12-19T01:30:22"
   },
   "SOC": {
     "sector": "Energy",
@@ -23864,7 +23789,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-18T01:37:52"
+    "fetched_at": "2026-12-19T01:30:25"
   },
   "BDCI": {
     "sector": "Financial Services",
@@ -24031,8 +23956,8 @@
   "GSRF": {
     "sector": "Financial Services",
     "industry": "Shell Companies",
-    "marketCap": 303611776,
-    "fetched_at": "2026-11-18T03:38:01"
+    "marketCap": 304640960,
+    "fetched_at": "2026-12-19T01:29:58"
   },
   "NXDT": {
     "sector": "Real Estate",
@@ -24218,7 +24143,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-18T01:38:00"
+    "fetched_at": "2026-12-19T01:29:52"
   },
   "EVOX": {
     "sector": "Financial Services",
@@ -24380,8 +24305,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "error": "Too Many Requests. Rate limited. Try after a while.",
-    "fetched_at": "2026-12-18T01:38:18"
+    "fetched_at": "2026-12-19T01:30:18"
   },
   "ACCO": {
     "sector": "Industrials",
@@ -24399,8 +24323,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "error": "Too Many Requests. Rate limited. Try after a while.",
-    "fetched_at": "2026-12-18T01:38:19"
+    "fetched_at": "2026-12-19T01:30:01"
   },
   "ITHA": {
     "sector": "Financial Services",
@@ -24484,7 +24407,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-18T01:38:06"
+    "fetched_at": "2026-12-19T01:30:11"
   },
   "EVI": {
     "sector": "Industrials",
@@ -24496,8 +24419,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "error": "Too Many Requests. Rate limited. Try after a while.",
-    "fetched_at": "2026-12-18T01:38:18"
+    "fetched_at": "2026-12-19T01:30:09"
   },
   "INR": {
     "sector": "Energy",
@@ -24509,7 +24431,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-18T01:38:00"
+    "fetched_at": "2026-12-19T01:29:52"
   },
   "YSS": {
     "sector": "Industrials",
@@ -24548,24 +24470,22 @@
     "fetched_at": "2026-12-16T10:31:22"
   },
   "BGIN": {
-    "sector": "",
-    "industry": "",
-    "marketCap": 0,
-    "fetched_at": "2026-12-18T01:38:04"
+    "sector": "Technology",
+    "industry": "Computer Hardware",
+    "marketCap": 784032064,
+    "fetched_at": "2026-12-19T01:30:30"
   },
   "HBANZ": {
-    "sector": "",
-    "industry": "",
+    "sector": "Financial Services",
+    "industry": "Banks - Regional",
     "marketCap": 0,
-    "error": "Too Many Requests. Rate limited. Try after a while.",
-    "fetched_at": "2026-12-18T01:38:17"
+    "fetched_at": "2026-12-19T01:30:26"
   },
   "MLCIL": {
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "error": "Too Many Requests. Rate limited. Try after a while.",
-    "fetched_at": "2026-12-18T01:38:20"
+    "fetched_at": "2026-12-19T01:30:29"
   },
   "SLQT": {
     "sector": "Financial Services",
@@ -24595,8 +24515,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "error": "Too Many Requests. Rate limited. Try after a while.",
-    "fetched_at": "2026-12-18T01:38:17"
+    "fetched_at": "2026-12-19T01:30:17"
   },
   "FPS": {
     "sector": "Industrials",
@@ -24650,7 +24569,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-18T01:37:45"
+    "fetched_at": "2026-12-19T01:29:56"
   },
   "AGMB": {
     "sector": "Healthcare",
@@ -24662,8 +24581,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "error": "Too Many Requests. Rate limited. Try after a while.",
-    "fetched_at": "2026-12-18T01:38:12"
+    "fetched_at": "2026-12-19T01:30:16"
   },
   "EGG": {
     "sector": "Industrials",
@@ -24711,7 +24629,7 @@
     "sector": "",
     "industry": "",
     "marketCap": 0,
-    "fetched_at": "2026-12-18T01:37:49"
+    "fetched_at": "2026-12-19T01:30:05"
   },
   "MEVO": {
     "sector": "Financial Services",
@@ -24784,5 +24702,11 @@
     "industry": "Other Precious Metals & Mining",
     "marketCap": 818397888,
     "fetched_at": "2026-12-15T16:21:13"
+  },
+  "MMED": {
+    "sector": "Healthcare",
+    "industry": "Medical Instruments & Supplies",
+    "marketCap": 5610074624,
+    "fetched_at": "2026-12-19T01:30:07"
   }
 }

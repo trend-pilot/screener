@@ -1,59 +1,101 @@
 {
-"_date": "2026-12-18",
+"_date": "2026-12-19",
 "_fired_names": [
-"Capital Markets",
-"Communication Equipment",
-"Insurance - Life",
-"Other Industrial Metals & Mining",
+"Aerospace & Defense",
+"Computer Hardware",
+"Oil & Gas E&P",
+"Oil & Gas Equipment & Services",
 "Pollution & Treatment Controls",
-"Semiconductor Equipment & Materials",
-"Semiconductors",
-"Steel"
+"Security & Protection Services",
+"Software - Infrastructure",
+"Telecom Services"
 ],
-"Semiconductors": {
+"Computer Hardware": {
+"consecutive_days": 1,
+"first_fired": "2026-12-19",
+"last_avg_pct": 6.15,
+"ever_fired": true
+},
+"Oil & Gas Equipment & Services": {
+"consecutive_days": 1,
+"first_fired": "2026-12-19",
+"last_avg_pct": 5.97,
+"ever_fired": true
+},
+"Aerospace & Defense": {
+"consecutive_days": 1,
+"first_fired": "2026-12-19",
+"last_avg_pct": 4.35,
+"ever_fired": true
+},
+"Security & Protection Services": {
+"consecutive_days": 1,
+"first_fired": "2026-12-19",
+"last_avg_pct": 4.25,
+"ever_fired": true
+},
+"Pollution & Treatment Controls": {
 "consecutive_days": 2,
+"first_fired": "2026-12-18",
+"last_avg_pct": 4.0,
+"ever_fired": true
+},
+"Telecom Services": {
+"consecutive_days": 1,
+"first_fired": "2026-12-19",
+"last_avg_pct": 3.74,
+"ever_fired": true
+},
+"Oil & Gas E&P": {
+"consecutive_days": 1,
+"first_fired": "2026-12-19",
+"last_avg_pct": 3.31,
+"ever_fired": true
+},
+"Software - Infrastructure": {
+"consecutive_days": 1,
+"first_fired": "2026-12-19",
+"last_avg_pct": 3.27,
+"ever_fired": true
+},
+"Semiconductors": {
+"consecutive_days": 0,
 "first_fired": "2026-12-17",
 "last_avg_pct": 9.35,
 "ever_fired": true
 },
 "Insurance - Life": {
-"consecutive_days": 1,
+"consecutive_days": 0,
 "first_fired": "2026-12-18",
 "last_avg_pct": 8.47,
 "ever_fired": true
 },
 "Semiconductor Equipment & Materials": {
-"consecutive_days": 1,
+"consecutive_days": 0,
 "first_fired": "2026-12-18",
 "last_avg_pct": 7.55,
 "ever_fired": true
 },
-"Pollution & Treatment Controls": {
-"consecutive_days": 1,
-"first_fired": "2026-12-18",
-"last_avg_pct": 7.25,
-"ever_fired": true
-},
 "Communication Equipment": {
-"consecutive_days": 1,
+"consecutive_days": 0,
 "first_fired": "2026-12-18",
 "last_avg_pct": 6.96,
 "ever_fired": true
 },
 "Capital Markets": {
-"consecutive_days": 1,
+"consecutive_days": 0,
 "first_fired": "2026-12-18",
 "last_avg_pct": 6.65,
 "ever_fired": true
 },
 "Steel": {
-"consecutive_days": 1,
+"consecutive_days": 0,
 "first_fired": "2026-12-18",
 "last_avg_pct": 6.1,
 "ever_fired": true
 },
 "Other Industrial Metals & Mining": {
-"consecutive_days": 1,
+"consecutive_days": 0,
 "first_fired": "2026-12-18",
 "last_avg_pct": 5.65,
 "ever_fired": true
@@ -226,12 +268,6 @@
 "last_avg_pct": 3.65,
 "ever_fired": true
 },
-"Software - Infrastructure": {
-"consecutive_days": 0,
-"first_fired": "2026-12-09",
-"last_avg_pct": 2.46,
-"ever_fired": true
-},
 "Education & Training Services": {
 "consecutive_days": 0,
 "first_fired": "2026-12-09",
@@ -242,12 +278,6 @@
 "consecutive_days": 0,
 "first_fired": "2026-12-09",
 "last_avg_pct": 1.67,
-"ever_fired": true
-},
-"Telecom Services": {
-"consecutive_days": 0,
-"first_fired": "2026-12-08",
-"last_avg_pct": 1.54,
 "ever_fired": true
 },
 "Consumer Electronics": {
@@ -302,12 +332,6 @@
 "consecutive_days": 0,
 "first_fired": "2026-12-03",
 "last_avg_pct": 5.24,
-"ever_fired": true
-},
-"Computer Hardware": {
-"consecutive_days": 0,
-"first_fired": "2026-12-03",
-"last_avg_pct": 3.66,
 "ever_fired": true
 },
 "Utilities - Renewable": {
@@ -424,12 +448,6 @@
 "last_avg_pct": 0.94,
 "ever_fired": true
 },
-"Oil & Gas E&P": {
-"consecutive_days": 0,
-"first_fired": "2026-11-18",
-"last_avg_pct": -0.93,
-"ever_fired": true
-},
 "Internet Content & Information": {
 "consecutive_days": 0,
 "first_fired": "2026-11-18",
@@ -514,12 +532,6 @@
 "last_avg_pct": 1.72,
 "ever_fired": true
 },
-"Security & Protection Services": {
-"consecutive_days": 0,
-"first_fired": "2026-11-11",
-"last_avg_pct": 2.68,
-"ever_fired": true
-},
 "Insurance - Reinsurance": {
 "consecutive_days": 0,
 "first_fired": "2026-11-11",
@@ -542,12 +554,6 @@
 "consecutive_days": 0,
 "first_fired": "2026-11-08",
 "last_avg_pct": 10.4,
-"ever_fired": true
-},
-"Aerospace & Defense": {
-"consecutive_days": 0,
-"first_fired": "2026-11-08",
-"last_avg_pct": 5.64,
 "ever_fired": true
 },
 "Scientific & Technical Instruments": {
@@ -614,12 +620,6 @@
 "consecutive_days": 0,
 "first_fired": "2026-10-31",
 "last_avg_pct": 2.67,
-"ever_fired": true
-},
-"Oil & Gas Equipment & Services": {
-"consecutive_days": 0,
-"first_fired": "2026-10-25",
-"last_avg_pct": 4.27,
 "ever_fired": true
 },
 "Oil & Gas Integrated": {
