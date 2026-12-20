@@ -1,59 +1,83 @@
 {
-"_date": "2026-12-19",
+"_date": "2026-12-20",
 "_fired_names": [
 "Aerospace & Defense",
+"Coking Coal",
 "Computer Hardware",
-"Oil & Gas E&P",
+"Department Stores",
+"Luxury Goods",
+"Oil & Gas Drilling",
 "Oil & Gas Equipment & Services",
-"Pollution & Treatment Controls",
-"Security & Protection Services",
-"Software - Infrastructure",
-"Telecom Services"
+"Pollution & Treatment Controls"
 ],
+"Coking Coal": {
+"consecutive_days": 1,
+"first_fired": "2026-12-20",
+"last_avg_pct": 5.52,
+"ever_fired": true
+},
 "Computer Hardware": {
-"consecutive_days": 1,
+"consecutive_days": 2,
 "first_fired": "2026-12-19",
-"last_avg_pct": 6.15,
+"last_avg_pct": 4.6,
 "ever_fired": true
 },
-"Oil & Gas Equipment & Services": {
+"Oil & Gas Drilling": {
 "consecutive_days": 1,
-"first_fired": "2026-12-19",
-"last_avg_pct": 5.97,
-"ever_fired": true
-},
-"Aerospace & Defense": {
-"consecutive_days": 1,
-"first_fired": "2026-12-19",
+"first_fired": "2026-12-20",
 "last_avg_pct": 4.35,
 "ever_fired": true
 },
-"Security & Protection Services": {
-"consecutive_days": 1,
-"first_fired": "2026-12-19",
-"last_avg_pct": 4.25,
-"ever_fired": true
-},
 "Pollution & Treatment Controls": {
-"consecutive_days": 2,
+"consecutive_days": 3,
 "first_fired": "2026-12-18",
 "last_avg_pct": 4.0,
 "ever_fired": true
 },
-"Telecom Services": {
+"Oil & Gas Equipment & Services": {
+"consecutive_days": 2,
+"first_fired": "2026-12-19",
+"last_avg_pct": 3.74,
+"ever_fired": true
+},
+"Department Stores": {
 "consecutive_days": 1,
+"first_fired": "2026-12-20",
+"last_avg_pct": 3.7,
+"ever_fired": true
+},
+"Aerospace & Defense": {
+"consecutive_days": 2,
+"first_fired": "2026-12-19",
+"last_avg_pct": 3.6,
+"ever_fired": true
+},
+"Luxury Goods": {
+"consecutive_days": 1,
+"first_fired": "2026-12-20",
+"last_avg_pct": 3.36,
+"ever_fired": true
+},
+"Security & Protection Services": {
+"consecutive_days": 0,
+"first_fired": "2026-12-19",
+"last_avg_pct": 4.25,
+"ever_fired": true
+},
+"Telecom Services": {
+"consecutive_days": 0,
 "first_fired": "2026-12-19",
 "last_avg_pct": 3.74,
 "ever_fired": true
 },
 "Oil & Gas E&P": {
-"consecutive_days": 1,
+"consecutive_days": 0,
 "first_fired": "2026-12-19",
 "last_avg_pct": 3.31,
 "ever_fired": true
 },
 "Software - Infrastructure": {
-"consecutive_days": 1,
+"consecutive_days": 0,
 "first_fired": "2026-12-19",
 "last_avg_pct": 3.27,
 "ever_fired": true
@@ -226,12 +250,6 @@
 "last_avg_pct": -2.72,
 "ever_fired": true
 },
-"Coking Coal": {
-"consecutive_days": 0,
-"first_fired": "2026-12-10",
-"last_avg_pct": 4.5,
-"ever_fired": true
-},
 "Thermal Coal": {
 "consecutive_days": 0,
 "first_fired": "2026-12-10",
@@ -364,18 +382,6 @@
 "last_avg_pct": 5.54,
 "ever_fired": true
 },
-"Oil & Gas Drilling": {
-"consecutive_days": 0,
-"first_fired": "2026-11-26",
-"last_avg_pct": 3.0,
-"ever_fired": true
-},
-"Department Stores": {
-"consecutive_days": 0,
-"first_fired": "2026-11-25",
-"last_avg_pct": 7.33,
-"ever_fired": true
-},
 "Drug Manufacturers - General": {
 "consecutive_days": 0,
 "first_fired": "2026-11-25",
@@ -440,12 +446,6 @@
 "consecutive_days": 0,
 "first_fired": "2026-11-19",
 "last_avg_pct": 3.01,
-"ever_fired": true
-},
-"Luxury Goods": {
-"consecutive_days": 0,
-"first_fired": "2026-11-18",
-"last_avg_pct": 0.94,
 "ever_fired": true
 },
 "Internet Content & Information": {
