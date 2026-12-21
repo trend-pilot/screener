@@ -1,59 +1,71 @@
 {
-"_date": "2026-12-20",
+"_date": "2026-12-21",
 "_fired_names": [
 "Aerospace & Defense",
+"Auto Manufacturers",
 "Coking Coal",
 "Computer Hardware",
 "Department Stores",
-"Luxury Goods",
 "Oil & Gas Drilling",
 "Oil & Gas Equipment & Services",
-"Pollution & Treatment Controls"
+"Thermal Coal"
 ],
 "Coking Coal": {
-"consecutive_days": 1,
+"consecutive_days": 2,
 "first_fired": "2026-12-20",
 "last_avg_pct": 5.52,
 "ever_fired": true
 },
 "Computer Hardware": {
-"consecutive_days": 2,
+"consecutive_days": 3,
 "first_fired": "2026-12-19",
 "last_avg_pct": 4.6,
 "ever_fired": true
 },
 "Oil & Gas Drilling": {
-"consecutive_days": 1,
+"consecutive_days": 2,
 "first_fired": "2026-12-20",
 "last_avg_pct": 4.35,
 "ever_fired": true
 },
-"Pollution & Treatment Controls": {
+"Department Stores": {
+"consecutive_days": 2,
+"first_fired": "2026-12-20",
+"last_avg_pct": 3.67,
+"ever_fired": true
+},
+"Aerospace & Defense": {
 "consecutive_days": 3,
+"first_fired": "2026-12-19",
+"last_avg_pct": 3.58,
+"ever_fired": true
+},
+"Oil & Gas Equipment & Services": {
+"consecutive_days": 3,
+"first_fired": "2026-12-19",
+"last_avg_pct": 3.35,
+"ever_fired": true
+},
+"Thermal Coal": {
+"consecutive_days": 1,
+"first_fired": "2026-12-21",
+"last_avg_pct": 3.07,
+"ever_fired": true
+},
+"Auto Manufacturers": {
+"consecutive_days": 1,
+"first_fired": "2026-12-21",
+"last_avg_pct": 3.04,
+"ever_fired": true
+},
+"Pollution & Treatment Controls": {
+"consecutive_days": 0,
 "first_fired": "2026-12-18",
 "last_avg_pct": 4.0,
 "ever_fired": true
 },
-"Oil & Gas Equipment & Services": {
-"consecutive_days": 2,
-"first_fired": "2026-12-19",
-"last_avg_pct": 3.74,
-"ever_fired": true
-},
-"Department Stores": {
-"consecutive_days": 1,
-"first_fired": "2026-12-20",
-"last_avg_pct": 3.7,
-"ever_fired": true
-},
-"Aerospace & Defense": {
-"consecutive_days": 2,
-"first_fired": "2026-12-19",
-"last_avg_pct": 3.6,
-"ever_fired": true
-},
 "Luxury Goods": {
-"consecutive_days": 1,
+"consecutive_days": 0,
 "first_fired": "2026-12-20",
 "last_avg_pct": 3.36,
 "ever_fired": true
@@ -208,12 +220,6 @@
 "last_avg_pct": 4.17,
 "ever_fired": true
 },
-"Auto Manufacturers": {
-"consecutive_days": 0,
-"first_fired": "2026-12-12",
-"last_avg_pct": 3.44,
-"ever_fired": true
-},
 "Travel Services": {
 "consecutive_days": 0,
 "first_fired": "2026-12-12",
@@ -248,12 +254,6 @@
 "consecutive_days": 0,
 "first_fired": "2026-12-11",
 "last_avg_pct": -2.72,
-"ever_fired": true
-},
-"Thermal Coal": {
-"consecutive_days": 0,
-"first_fired": "2026-12-10",
-"last_avg_pct": 3.9,
 "ever_fired": true
 },
 "Other Precious Metals & Mining": {

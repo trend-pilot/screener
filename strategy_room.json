@@ -1,5 +1,5 @@
 {
-  "data_date": "2026-12-20",
+  "data_date": "2026-12-21",
   "track": "g3+g0+g1+g2",
   "logic_version": "v6.15(v2.4)",
   "nav": 0.8117,
@@ -11,26 +11,6 @@
   "runner_count": 0,
   "regime": "🟡 Uptrend Under Pressure",
   "signals": [
-    {
-      "ticker": "ANET",
-      "industry": "Computer Hardware",
-      "pattern": "이중바닥",
-      "signal_close": 226.2,
-      "pivot": 229.68,
-      "dist": -1.5,
-      "rvol": 1.93,
-      "score": 91.67
-    },
-    {
-      "ticker": "BGIN",
-      "industry": "Computer Hardware",
-      "pattern": "파워플레이",
-      "signal_close": 6.93,
-      "pivot": 6.96,
-      "dist": -0.4,
-      "rvol": 4.99,
-      "score": 87.74
-    },
     {
       "ticker": "SWBI",
       "industry": "Aerospace & Defense",
@@ -66,11 +46,11 @@
     "tqqq": null
   },
   "risk": {
-    "days": 149,
+    "days": 150,
     "ret": -18.83,
     "sharpe": -1.59,
     "sortino": -0.85,
-    "vol": 21.5,
+    "vol": 21.4,
     "mdd": -24.3,
     "ret_mdd": 0.78,
     "day_hi": 3.9,
@@ -834,6 +814,11 @@
       "date": "2026-12-20",
       "nav": 0.8117,
       "chg": -0.01
+    },
+    {
+      "date": "2026-12-21",
+      "nav": 0.8117,
+      "chg": 0.0
     }
   ],
   "holdings": [
@@ -846,7 +831,7 @@
       "cur": 226.2,
       "runner": false,
       "partial": null,
-      "dte": null
+      "dte": 35
     },
     {
       "ticker": "BGIN",
@@ -1226,36 +1211,12 @@
     "stress": true,
     "l1_lo": 15,
     "l1_hi": 35,
-    "lead_n": 35,
-    "strong_sectors": 2,
+    "lead_n": 40,
+    "strong_sectors": 3,
     "strong_ind": 8,
     "note": "L1 15~35% (스트레스 −15 반영)"
   },
   "daily_history": [
-    {
-      "date": "2026-09-22",
-      "regime": "rally",
-      "breadth": 0.0,
-      "wdd": 8.0,
-      "alloc_lo": 5,
-      "alloc_hi": 15,
-      "stress": true,
-      "lead_n": 4,
-      "strong_sectors": 2,
-      "t": 417,
-      "ph": {
-        "4+": 5,
-        "4": 7,
-        "5+": 0,
-        "5": 5,
-        "3": 156,
-        "2": 59,
-        "1": 149,
-        "6": 36,
-        "7": 0,
-        "0": 0
-      }
-    },
     {
       "date": "2026-09-23",
       "regime": "pressure",
@@ -3391,6 +3352,30 @@
         "7": 0,
         "0": 0
       }
+    },
+    {
+      "date": "2026-12-21",
+      "regime": "pressure",
+      "breadth": 44.2,
+      "wdd": null,
+      "alloc_lo": 15,
+      "alloc_hi": 35,
+      "stress": true,
+      "lead_n": 40,
+      "strong_sectors": 3,
+      "t": 3258,
+      "ph": {
+        "4+": 42,
+        "4": 127,
+        "5+": 0,
+        "5": 91,
+        "3": 647,
+        "2": 655,
+        "1": 1181,
+        "6": 515,
+        "7": 0,
+        "0": 0
+      }
     }
   ],
   "market_sent": null,
@@ -3411,9 +3396,11 @@
       "oneill_8w_active": false,
       "reentry": false,
       "px_hist": [
+        226.2,
         226.2
       ],
-      "px_hist_d": "2026-12-20"
+      "px_hist_d": "2026-12-21",
+      "dte": 35
     },
     {
       "ticker": "BGIN",
@@ -3430,9 +3417,11 @@
       "oneill_8w_active": false,
       "reentry": false,
       "px_hist": [
+        6.93,
         6.93
       ],
-      "px_hist_d": "2026-12-20"
+      "px_hist_d": "2026-12-21",
+      "dte": null
     }
   ],
   "_closed": [
