@@ -1,61 +1,103 @@
 {
-"_date": "2026-12-21",
+"_date": "2026-12-22",
 "_fired_names": [
-"Aerospace & Defense",
 "Auto Manufacturers",
-"Coking Coal",
-"Computer Hardware",
-"Department Stores",
-"Oil & Gas Drilling",
-"Oil & Gas Equipment & Services",
-"Thermal Coal"
+"Broadcasting",
+"Chemicals",
+"Consumer Electronics",
+"Health Information Services",
+"Internet Content & Information",
+"Paper & Paper Products",
+"REIT - Mortgage"
 ],
-"Coking Coal": {
+"Auto Manufacturers": {
 "consecutive_days": 2,
+"first_fired": "2026-12-21",
+"last_avg_pct": 4.68,
+"ever_fired": true
+},
+"Internet Content & Information": {
+"consecutive_days": 1,
+"first_fired": "2026-12-22",
+"last_avg_pct": 3.36,
+"ever_fired": true
+},
+"Consumer Electronics": {
+"consecutive_days": 1,
+"first_fired": "2026-12-22",
+"last_avg_pct": 3.2,
+"ever_fired": true
+},
+"Paper & Paper Products": {
+"consecutive_days": 1,
+"first_fired": "2026-12-22",
+"last_avg_pct": 2.8,
+"ever_fired": true
+},
+"Broadcasting": {
+"consecutive_days": 1,
+"first_fired": "2026-12-22",
+"last_avg_pct": 2.75,
+"ever_fired": true
+},
+"Health Information Services": {
+"consecutive_days": 1,
+"first_fired": "2026-12-22",
+"last_avg_pct": 2.71,
+"ever_fired": true
+},
+"Chemicals": {
+"consecutive_days": 1,
+"first_fired": "2026-12-22",
+"last_avg_pct": 2.66,
+"ever_fired": true
+},
+"REIT - Mortgage": {
+"consecutive_days": 1,
+"first_fired": "2026-12-22",
+"last_avg_pct": 2.48,
+"ever_fired": true
+},
+"Coking Coal": {
+"consecutive_days": 0,
 "first_fired": "2026-12-20",
 "last_avg_pct": 5.52,
 "ever_fired": true
 },
 "Computer Hardware": {
-"consecutive_days": 3,
+"consecutive_days": 0,
 "first_fired": "2026-12-19",
 "last_avg_pct": 4.6,
 "ever_fired": true
 },
 "Oil & Gas Drilling": {
-"consecutive_days": 2,
+"consecutive_days": 0,
 "first_fired": "2026-12-20",
 "last_avg_pct": 4.35,
 "ever_fired": true
 },
 "Department Stores": {
-"consecutive_days": 2,
+"consecutive_days": 0,
 "first_fired": "2026-12-20",
 "last_avg_pct": 3.67,
 "ever_fired": true
 },
 "Aerospace & Defense": {
-"consecutive_days": 3,
+"consecutive_days": 0,
 "first_fired": "2026-12-19",
 "last_avg_pct": 3.58,
 "ever_fired": true
 },
 "Oil & Gas Equipment & Services": {
-"consecutive_days": 3,
+"consecutive_days": 0,
 "first_fired": "2026-12-19",
 "last_avg_pct": 3.35,
 "ever_fired": true
 },
 "Thermal Coal": {
-"consecutive_days": 1,
+"consecutive_days": 0,
 "first_fired": "2026-12-21",
 "last_avg_pct": 3.07,
-"ever_fired": true
-},
-"Auto Manufacturers": {
-"consecutive_days": 1,
-"first_fired": "2026-12-21",
-"last_avg_pct": 3.04,
 "ever_fired": true
 },
 "Pollution & Treatment Controls": {
@@ -166,12 +208,6 @@
 "last_avg_pct": 3.3,
 "ever_fired": true
 },
-"Health Information Services": {
-"consecutive_days": 0,
-"first_fired": "2026-12-17",
-"last_avg_pct": 3.3,
-"ever_fired": true
-},
 "Building Materials": {
 "consecutive_days": 0,
 "first_fired": "2026-12-17",
@@ -232,12 +268,6 @@
 "last_avg_pct": 3.18,
 "ever_fired": true
 },
-"Broadcasting": {
-"consecutive_days": 0,
-"first_fired": "2026-12-11",
-"last_avg_pct": 2.3,
-"ever_fired": true
-},
 "Conglomerates": {
 "consecutive_days": 0,
 "first_fired": "2026-12-11",
@@ -296,12 +326,6 @@
 "consecutive_days": 0,
 "first_fired": "2026-12-09",
 "last_avg_pct": 1.67,
-"ever_fired": true
-},
-"Consumer Electronics": {
-"consecutive_days": 0,
-"first_fired": "2026-12-08",
-"last_avg_pct": 1.47,
 "ever_fired": true
 },
 "Internet Retail": {
@@ -448,12 +472,6 @@
 "last_avg_pct": 3.01,
 "ever_fired": true
 },
-"Internet Content & Information": {
-"consecutive_days": 0,
-"first_fired": "2026-11-18",
-"last_avg_pct": -1.73,
-"ever_fired": true
-},
 "Specialty Retail": {
 "consecutive_days": 0,
 "first_fired": "2026-11-18",
@@ -550,12 +568,6 @@
 "last_avg_pct": 7.34,
 "ever_fired": true
 },
-"Paper & Paper Products": {
-"consecutive_days": 0,
-"first_fired": "2026-11-08",
-"last_avg_pct": 10.4,
-"ever_fired": true
-},
 "Scientific & Technical Instruments": {
 "consecutive_days": 0,
 "first_fired": "2026-11-07",
@@ -586,12 +598,6 @@
 "last_avg_pct": 1.59,
 "ever_fired": true
 },
-"REIT - Mortgage": {
-"consecutive_days": 0,
-"first_fired": "2026-11-05",
-"last_avg_pct": 1.2,
-"ever_fired": true
-},
 "Beverages - Brewers": {
 "consecutive_days": 0,
 "first_fired": "2026-11-01",
@@ -608,12 +614,6 @@
 "consecutive_days": 0,
 "first_fired": "2026-10-31",
 "last_avg_pct": 5.19,
-"ever_fired": true
-},
-"Chemicals": {
-"consecutive_days": 0,
-"first_fired": "2026-10-31",
-"last_avg_pct": 3.92,
 "ever_fired": true
 },
 "Confectioners": {
