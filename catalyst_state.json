@@ -1,6 +1,28 @@
 {
-"_date": "2026-12-24",
-"_fired_names": [],
+"_date": "2026-12-25",
+"_fired_names": [
+"Insurance - Life",
+"REIT - Mortgage",
+"Real Estate Services"
+],
+"REIT - Mortgage": {
+"consecutive_days": 1,
+"first_fired": "2026-12-25",
+"last_avg_pct": 1.98,
+"ever_fired": true
+},
+"Insurance - Life": {
+"consecutive_days": 1,
+"first_fired": "2026-12-25",
+"last_avg_pct": 1.47,
+"ever_fired": true
+},
+"Real Estate Services": {
+"consecutive_days": 1,
+"first_fired": "2026-12-25",
+"last_avg_pct": 1.35,
+"ever_fired": true
+},
 "Auto Manufacturers": {
 "consecutive_days": 0,
 "first_fired": "2026-12-21",
@@ -41,12 +63,6 @@
 "consecutive_days": 0,
 "first_fired": "2026-12-22",
 "last_avg_pct": 2.66,
-"ever_fired": true
-},
-"REIT - Mortgage": {
-"consecutive_days": 0,
-"first_fired": "2026-12-22",
-"last_avg_pct": 2.48,
 "ever_fired": true
 },
 "Coking Coal": {
@@ -131,12 +147,6 @@
 "consecutive_days": 0,
 "first_fired": "2026-12-17",
 "last_avg_pct": 9.35,
-"ever_fired": true
-},
-"Insurance - Life": {
-"consecutive_days": 0,
-"first_fired": "2026-12-18",
-"last_avg_pct": 8.47,
 "ever_fired": true
 },
 "Semiconductor Equipment & Materials": {
@@ -569,12 +579,6 @@
 "consecutive_days": 0,
 "first_fired": "2026-11-06",
 "last_avg_pct": 1.8,
-"ever_fired": true
-},
-"Real Estate Services": {
-"consecutive_days": 0,
-"first_fired": "2026-11-05",
-"last_avg_pct": 2.95,
 "ever_fired": true
 },
 "Insurance - Diversified": {
