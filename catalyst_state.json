@@ -1,24 +1,77 @@
 {
-"_date": "2026-12-25",
+"_date": "2026-12-26",
 "_fired_names": [
-"Insurance - Life",
-"REIT - Mortgage",
-"Real Estate Services"
+"Advertising Agencies",
+"Beverages - Wineries & Distilleries",
+"Capital Markets",
+"Leisure",
+"Mortgage Finance",
+"Paper & Paper Products",
+"Resorts & Casinos",
+"Utilities - Renewable"
 ],
-"REIT - Mortgage": {
+"Utilities - Renewable": {
 "consecutive_days": 1,
+"first_fired": "2026-12-26",
+"last_avg_pct": 13.96,
+"ever_fired": true
+},
+"Beverages - Wineries & Distilleries": {
+"consecutive_days": 1,
+"first_fired": "2026-12-26",
+"last_avg_pct": 2.05,
+"ever_fired": true
+},
+"Paper & Paper Products": {
+"consecutive_days": 1,
+"first_fired": "2026-12-26",
+"last_avg_pct": 2.03,
+"ever_fired": true
+},
+"Resorts & Casinos": {
+"consecutive_days": 1,
+"first_fired": "2026-12-26",
+"last_avg_pct": 1.88,
+"ever_fired": true
+},
+"Advertising Agencies": {
+"consecutive_days": 1,
+"first_fired": "2026-12-26",
+"last_avg_pct": 1.72,
+"ever_fired": true
+},
+"Capital Markets": {
+"consecutive_days": 1,
+"first_fired": "2026-12-26",
+"last_avg_pct": 1.72,
+"ever_fired": true
+},
+"Leisure": {
+"consecutive_days": 1,
+"first_fired": "2026-12-26",
+"last_avg_pct": 1.65,
+"ever_fired": true
+},
+"Mortgage Finance": {
+"consecutive_days": 1,
+"first_fired": "2026-12-26",
+"last_avg_pct": 1.65,
+"ever_fired": true
+},
+"REIT - Mortgage": {
+"consecutive_days": 0,
 "first_fired": "2026-12-25",
 "last_avg_pct": 1.98,
 "ever_fired": true
 },
 "Insurance - Life": {
-"consecutive_days": 1,
+"consecutive_days": 0,
 "first_fired": "2026-12-25",
 "last_avg_pct": 1.47,
 "ever_fired": true
 },
 "Real Estate Services": {
-"consecutive_days": 1,
+"consecutive_days": 0,
 "first_fired": "2026-12-25",
 "last_avg_pct": 1.35,
 "ever_fired": true
@@ -39,12 +92,6 @@
 "consecutive_days": 0,
 "first_fired": "2026-12-22",
 "last_avg_pct": 3.2,
-"ever_fired": true
-},
-"Paper & Paper Products": {
-"consecutive_days": 0,
-"first_fired": "2026-12-22",
-"last_avg_pct": 2.8,
 "ever_fired": true
 },
 "Broadcasting": {
@@ -161,12 +208,6 @@
 "last_avg_pct": 6.96,
 "ever_fired": true
 },
-"Capital Markets": {
-"consecutive_days": 0,
-"first_fired": "2026-12-18",
-"last_avg_pct": 6.65,
-"ever_fired": true
-},
 "Steel": {
 "consecutive_days": 0,
 "first_fired": "2026-12-18",
@@ -251,12 +292,6 @@
 "last_avg_pct": 8.43,
 "ever_fired": true
 },
-"Mortgage Finance": {
-"consecutive_days": 0,
-"first_fired": "2026-12-12",
-"last_avg_pct": 4.17,
-"ever_fired": true
-},
 "Travel Services": {
 "consecutive_days": 0,
 "first_fired": "2026-12-12",
@@ -309,12 +344,6 @@
 "consecutive_days": 0,
 "first_fired": "2026-12-09",
 "last_avg_pct": 4.52,
-"ever_fired": true
-},
-"Advertising Agencies": {
-"consecutive_days": 0,
-"first_fired": "2026-12-08",
-"last_avg_pct": 3.65,
 "ever_fired": true
 },
 "Education & Training Services": {
@@ -375,12 +404,6 @@
 "consecutive_days": 0,
 "first_fired": "2026-12-03",
 "last_avg_pct": 5.24,
-"ever_fired": true
-},
-"Utilities - Renewable": {
-"consecutive_days": 0,
-"first_fired": "2026-12-02",
-"last_avg_pct": 3.11,
 "ever_fired": true
 },
 "Household & Personal Products": {
@@ -465,12 +488,6 @@
 "consecutive_days": 0,
 "first_fired": "2026-11-19",
 "last_avg_pct": 3.18,
-"ever_fired": true
-},
-"Leisure": {
-"consecutive_days": 0,
-"first_fired": "2026-11-19",
-"last_avg_pct": 3.01,
 "ever_fired": true
 },
 "Specialty Retail": {
@@ -633,12 +650,6 @@
 "consecutive_days": 0,
 "first_fired": "2026-10-21",
 "last_avg_pct": 1.05,
-"ever_fired": true
-},
-"Beverages - Wineries & Distilleries": {
-"consecutive_days": 0,
-"first_fired": "2026-10-17",
-"last_avg_pct": 2.27,
 "ever_fired": true
 },
 "Utilities - Regulated Gas": {
