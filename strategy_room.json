@@ -1,5 +1,5 @@
 {
-  "data_date": "2026-12-26",
+  "data_date": "2026-12-27",
   "track": "g3+g0+g1+g2",
   "logic_version": "v6.15(v2.4)",
   "nav": 0.8031,
@@ -25,11 +25,11 @@
     "tqqq": -23.22
   },
   "risk": {
-    "days": 155,
+    "days": 156,
     "ret": -19.69,
-    "sharpe": -1.64,
-    "sortino": -0.87,
-    "vol": 21.1,
+    "sharpe": -1.63,
+    "sortino": -0.86,
+    "vol": 21.0,
     "mdd": -25.3,
     "ret_mdd": 0.78,
     "day_hi": 3.9,
@@ -823,19 +823,24 @@
       "date": "2026-12-26",
       "nav": 0.8031,
       "chg": 0.31
+    },
+    {
+      "date": "2026-12-27",
+      "nav": 0.8031,
+      "chg": 0.01
     }
   ],
   "holdings": [
     {
       "ticker": "ANET",
       "entry": "2026-12-20",
-      "days": 4,
+      "days": 5,
       "cd": "",
       "entry_px": 226.2,
       "cur": 234.54,
       "runner": false,
       "partial": null,
-      "dte": null
+      "dte": 31
     }
   ],
   "runner_stats": {
@@ -2047,30 +2052,6 @@
     "note": "L1 60~80% (스트레스 −15 반영)"
   },
   "daily_history": [
-    {
-      "date": "2026-09-28",
-      "regime": "pressure",
-      "breadth": 48.5,
-      "wdd": 6.0,
-      "alloc_lo": 15,
-      "alloc_hi": 35,
-      "stress": true,
-      "lead_n": 58,
-      "strong_sectors": 5,
-      "t": 3386,
-      "ph": {
-        "4+": 43,
-        "4": 122,
-        "5+": 0,
-        "5": 145,
-        "3": 969,
-        "2": 601,
-        "1": 1216,
-        "6": 290,
-        "7": 0,
-        "0": 0
-      }
-    },
     {
       "date": "2026-09-29",
       "regime": "rally",
@@ -4206,6 +4187,30 @@
         "7": 0,
         "0": 0
       }
+    },
+    {
+      "date": "2026-12-27",
+      "regime": "resumed",
+      "breadth": 53.2,
+      "wdd": 6.0,
+      "alloc_lo": 60,
+      "alloc_hi": 80,
+      "stress": true,
+      "lead_n": 41,
+      "strong_sectors": 3,
+      "t": 3262,
+      "ph": {
+        "4+": 64,
+        "4": 127,
+        "5+": 0,
+        "5": 85,
+        "3": 718,
+        "2": 677,
+        "1": 1163,
+        "6": 428,
+        "7": 0,
+        "0": 0
+      }
     }
   ],
   "market_sent": {
@@ -5208,6 +5213,12 @@
       "spy": 0.9949,
       "qqq": 0.963,
       "tqqq": 0.7678
+    },
+    {
+      "date": "2026-12-27",
+      "spy": 0.9949,
+      "qqq": 0.963,
+      "tqqq": 0.7678
     }
   ],
   "_holdings": [
@@ -5220,7 +5231,7 @@
       "entry_value": 0.14207300021647973,
       "cur": 234.54,
       "max_gain_pct": 3.6870026525198885,
-      "days_in": 4,
+      "days_in": 5,
       "current_stop": 210.36599999999999,
       "runner": false,
       "oneill_8w_active": false,
@@ -5232,10 +5243,11 @@
         230.67,
         230.67,
         230.67,
+        234.54,
         234.54
       ],
-      "px_hist_d": "2026-12-26",
-      "dte": null
+      "px_hist_d": "2026-12-27",
+      "dte": 31
     }
   ],
   "_closed": [
