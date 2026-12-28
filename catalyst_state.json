@@ -1,5 +1,5 @@
 {
-"_date": "2026-12-27",
+"_date": "2026-12-28",
 "_fired_names": [
 "Advertising Agencies",
 "Beverages - Wineries & Distilleries",
@@ -11,49 +11,49 @@
 "Utilities - Renewable"
 ],
 "Utilities - Renewable": {
-"consecutive_days": 2,
+"consecutive_days": 3,
 "first_fired": "2026-12-26",
 "last_avg_pct": 13.96,
 "ever_fired": true
 },
 "Beverages - Wineries & Distilleries": {
-"consecutive_days": 2,
+"consecutive_days": 3,
 "first_fired": "2026-12-26",
 "last_avg_pct": 2.05,
 "ever_fired": true
 },
 "Paper & Paper Products": {
-"consecutive_days": 2,
+"consecutive_days": 3,
 "first_fired": "2026-12-26",
 "last_avg_pct": 2.03,
 "ever_fired": true
 },
 "Resorts & Casinos": {
-"consecutive_days": 2,
+"consecutive_days": 3,
 "first_fired": "2026-12-26",
 "last_avg_pct": 1.88,
 "ever_fired": true
 },
 "Advertising Agencies": {
-"consecutive_days": 2,
+"consecutive_days": 3,
 "first_fired": "2026-12-26",
 "last_avg_pct": 1.72,
 "ever_fired": true
 },
 "Capital Markets": {
-"consecutive_days": 2,
+"consecutive_days": 3,
 "first_fired": "2026-12-26",
 "last_avg_pct": 1.72,
 "ever_fired": true
 },
 "Leisure": {
-"consecutive_days": 2,
+"consecutive_days": 3,
 "first_fired": "2026-12-26",
 "last_avg_pct": 1.65,
 "ever_fired": true
 },
 "Mortgage Finance": {
-"consecutive_days": 2,
+"consecutive_days": 3,
 "first_fired": "2026-12-26",
 "last_avg_pct": 1.65,
 "ever_fired": true
