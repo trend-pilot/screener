@@ -1,59 +1,101 @@
 {
-"_date": "2026-12-28",
+"_date": "2026-12-29",
 "_fired_names": [
-"Advertising Agencies",
-"Beverages - Wineries & Distilleries",
-"Capital Markets",
-"Leisure",
-"Mortgage Finance",
-"Paper & Paper Products",
+"Aluminum",
+"Apparel Retail",
+"Confectioners",
+"Department Stores",
+"Other Industrial Metals & Mining",
 "Resorts & Casinos",
-"Utilities - Renewable"
+"Semiconductor Equipment & Materials",
+"Solar"
 ],
+"Department Stores": {
+"consecutive_days": 1,
+"first_fired": "2026-12-29",
+"last_avg_pct": 3.47,
+"ever_fired": true
+},
+"Apparel Retail": {
+"consecutive_days": 1,
+"first_fired": "2026-12-29",
+"last_avg_pct": 2.09,
+"ever_fired": true
+},
+"Solar": {
+"consecutive_days": 1,
+"first_fired": "2026-12-29",
+"last_avg_pct": 2.04,
+"ever_fired": true
+},
+"Semiconductor Equipment & Materials": {
+"consecutive_days": 1,
+"first_fired": "2026-12-29",
+"last_avg_pct": 1.68,
+"ever_fired": true
+},
+"Confectioners": {
+"consecutive_days": 1,
+"first_fired": "2026-12-29",
+"last_avg_pct": 1.6,
+"ever_fired": true
+},
+"Resorts & Casinos": {
+"consecutive_days": 4,
+"first_fired": "2026-12-26",
+"last_avg_pct": 1.55,
+"ever_fired": true
+},
+"Other Industrial Metals & Mining": {
+"consecutive_days": 1,
+"first_fired": "2026-12-29",
+"last_avg_pct": 1.31,
+"ever_fired": true
+},
+"Aluminum": {
+"consecutive_days": 1,
+"first_fired": "2026-12-29",
+"last_avg_pct": 1.2,
+"ever_fired": true
+},
 "Utilities - Renewable": {
-"consecutive_days": 3,
+"consecutive_days": 0,
 "first_fired": "2026-12-26",
 "last_avg_pct": 13.96,
 "ever_fired": true
 },
 "Beverages - Wineries & Distilleries": {
-"consecutive_days": 3,
+"consecutive_days": 0,
 "first_fired": "2026-12-26",
 "last_avg_pct": 2.05,
 "ever_fired": true
 },
 "Paper & Paper Products": {
-"consecutive_days": 3,
+"consecutive_days": 0,
 "first_fired": "2026-12-26",
 "last_avg_pct": 2.03,
 "ever_fired": true
 },
-"Resorts & Casinos": {
-"consecutive_days": 3,
-"first_fired": "2026-12-26",
-"last_avg_pct": 1.88,
-"ever_fired": true
-},
 "Advertising Agencies": {
-"consecutive_days": 3,
+"consecutive_days": 0,
 "first_fired": "2026-12-26",
 "last_avg_pct": 1.72,
 "ever_fired": true
 },
 "Capital Markets": {
-"consecutive_days": 3,
+"consecutive_days": 0,
 "first_fired": "2026-12-26",
 "last_avg_pct": 1.72,
 "ever_fired": true
 },
 "Leisure": {
-"consecutive_days": 3,
+"consecutive_days": 0,
 "first_fired": "2026-12-26",
 "last_avg_pct": 1.65,
 "ever_fired": true
 },
 "Mortgage Finance": {
-"consecutive_days": 3,
+"consecutive_days": 0,
 "first_fired": "2026-12-26",
 "last_avg_pct": 1.65,
 "ever_fired": true
@@ -130,12 +172,6 @@
 "last_avg_pct": 4.35,
 "ever_fired": true
 },
-"Department Stores": {
-"consecutive_days": 0,
-"first_fired": "2026-12-20",
-"last_avg_pct": 3.67,
-"ever_fired": true
-},
 "Aerospace & Defense": {
 "consecutive_days": 0,
 "first_fired": "2026-12-19",
@@ -196,12 +232,6 @@
 "last_avg_pct": 9.35,
 "ever_fired": true
 },
-"Semiconductor Equipment & Materials": {
-"consecutive_days": 0,
-"first_fired": "2026-12-18",
-"last_avg_pct": 7.55,
-"ever_fired": true
-},
 "Communication Equipment": {
 "consecutive_days": 0,
 "first_fired": "2026-12-18",
@@ -212,12 +242,6 @@
 "consecutive_days": 0,
 "first_fired": "2026-12-18",
 "last_avg_pct": 6.1,
-"ever_fired": true
-},
-"Other Industrial Metals & Mining": {
-"consecutive_days": 0,
-"first_fired": "2026-12-18",
-"last_avg_pct": 5.65,
 "ever_fired": true
 },
 "Metal Fabrication": {
@@ -424,12 +448,6 @@
 "last_avg_pct": 6.07,
 "ever_fired": true
 },
-"Solar": {
-"consecutive_days": 0,
-"first_fired": "2026-11-26",
-"last_avg_pct": 5.54,
-"ever_fired": true
-},
 "Drug Manufacturers - General": {
 "consecutive_days": 0,
 "first_fired": "2026-11-25",
@@ -442,22 +460,10 @@
 "last_avg_pct": 3.43,
 "ever_fired": true
 },
-"Apparel Retail": {
-"consecutive_days": 0,
-"first_fired": "2026-11-25",
-"last_avg_pct": 2.97,
-"ever_fired": true
-},
 "Medical Distribution": {
 "consecutive_days": 0,
 "first_fired": "2026-11-25",
 "last_avg_pct": 2.92,
-"ever_fired": true
-},
-"Aluminum": {
-"consecutive_days": 0,
-"first_fired": "2026-11-24",
-"last_avg_pct": 7.93,
 "ever_fired": true
 },
 "Insurance - Property & Casualty": {
@@ -626,12 +632,6 @@
 "consecutive_days": 0,
 "first_fired": "2026-10-31",
 "last_avg_pct": 5.19,
-"ever_fired": true
-},
-"Confectioners": {
-"consecutive_days": 0,
-"first_fired": "2026-10-31",
-"last_avg_pct": 2.67,
 "ever_fired": true
 },
 "Oil & Gas Integrated": {
