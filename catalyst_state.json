@@ -1,59 +1,94 @@
 {
-"_date": "2026-12-29",
+"_date": "2026-12-30",
 "_fired_names": [
-"Aluminum",
 "Apparel Retail",
-"Confectioners",
-"Department Stores",
-"Other Industrial Metals & Mining",
-"Resorts & Casinos",
-"Semiconductor Equipment & Materials",
-"Solar"
+"Education & Training Services",
+"Marine Shipping",
+"Oil & Gas E&P",
+"Oil & Gas Midstream",
+"Oil & Gas Refining & Marketing",
+"REIT - Hotel & Motel"
 ],
-"Department Stores": {
+"Marine Shipping": {
 "consecutive_days": 1,
+"first_fired": "2026-12-30",
+"last_avg_pct": 3.44,
+"ever_fired": true
+},
+"Oil & Gas Refining & Marketing": {
+"consecutive_days": 1,
+"first_fired": "2026-12-30",
+"last_avg_pct": 2.8,
+"ever_fired": true
+},
+"Oil & Gas Midstream": {
+"consecutive_days": 1,
+"first_fired": "2026-12-30",
+"last_avg_pct": 2.37,
+"ever_fired": true
+},
+"Apparel Retail": {
+"consecutive_days": 2,
+"first_fired": "2026-12-29",
+"last_avg_pct": 2.05,
+"ever_fired": true
+},
+"REIT - Hotel & Motel": {
+"consecutive_days": 1,
+"first_fired": "2026-12-30",
+"last_avg_pct": 1.68,
+"ever_fired": true
+},
+"Education & Training Services": {
+"consecutive_days": 1,
+"first_fired": "2026-12-30",
+"last_avg_pct": 1.62,
+"ever_fired": true
+},
+"Oil & Gas E&P": {
+"consecutive_days": 1,
+"first_fired": "2026-12-30",
+"last_avg_pct": 1.44,
+"ever_fired": true
+},
+"Department Stores": {
+"consecutive_days": 0,
 "first_fired": "2026-12-29",
 "last_avg_pct": 3.47,
 "ever_fired": true
 },
-"Apparel Retail": {
-"consecutive_days": 1,
-"first_fired": "2026-12-29",
-"last_avg_pct": 2.09,
-"ever_fired": true
-},
 "Solar": {
-"consecutive_days": 1,
+"consecutive_days": 0,
 "first_fired": "2026-12-29",
 "last_avg_pct": 2.04,
 "ever_fired": true
 },
 "Semiconductor Equipment & Materials": {
-"consecutive_days": 1,
+"consecutive_days": 0,
 "first_fired": "2026-12-29",
 "last_avg_pct": 1.68,
 "ever_fired": true
 },
 "Confectioners": {
-"consecutive_days": 1,
+"consecutive_days": 0,
 "first_fired": "2026-12-29",
 "last_avg_pct": 1.6,
 "ever_fired": true
 },
 "Resorts & Casinos": {
-"consecutive_days": 4,
+"consecutive_days": 0,
 "first_fired": "2026-12-26",
 "last_avg_pct": 1.55,
 "ever_fired": true
 },
 "Other Industrial Metals & Mining": {
-"consecutive_days": 1,
+"consecutive_days": 0,
 "first_fired": "2026-12-29",
 "last_avg_pct": 1.31,
 "ever_fired": true
 },
 "Aluminum": {
-"consecutive_days": 1,
+"consecutive_days": 0,
 "first_fired": "2026-12-29",
 "last_avg_pct": 1.2,
 "ever_fired": true
@@ -214,12 +249,6 @@
 "last_avg_pct": 3.74,
 "ever_fired": true
 },
-"Oil & Gas E&P": {
-"consecutive_days": 0,
-"first_fired": "2026-12-19",
-"last_avg_pct": 3.31,
-"ever_fired": true
-},
 "Software - Infrastructure": {
 "consecutive_days": 0,
 "first_fired": "2026-12-19",
@@ -266,12 +295,6 @@
 "consecutive_days": 0,
 "first_fired": "2026-12-17",
 "last_avg_pct": 3.88,
-"ever_fired": true
-},
-"Marine Shipping": {
-"consecutive_days": 0,
-"first_fired": "2026-12-17",
-"last_avg_pct": 3.3,
 "ever_fired": true
 },
 "Building Materials": {
@@ -368,18 +391,6 @@
 "consecutive_days": 0,
 "first_fired": "2026-12-09",
 "last_avg_pct": 4.52,
-"ever_fired": true
-},
-"Education & Training Services": {
-"consecutive_days": 0,
-"first_fired": "2026-12-09",
-"last_avg_pct": 1.83,
-"ever_fired": true
-},
-"Oil & Gas Midstream": {
-"consecutive_days": 0,
-"first_fired": "2026-12-09",
-"last_avg_pct": 1.67,
 "ever_fired": true
 },
 "Internet Retail": {
@@ -520,12 +531,6 @@
 "last_avg_pct": 1.18,
 "ever_fired": true
 },
-"REIT - Hotel & Motel": {
-"consecutive_days": 0,
-"first_fired": "2026-11-17",
-"last_avg_pct": 1.11,
-"ever_fired": true
-},
 "Insurance - Specialty": {
 "consecutive_days": 0,
 "first_fired": "2026-11-17",
@@ -566,12 +571,6 @@
 "consecutive_days": 0,
 "first_fired": "2026-11-14",
 "last_avg_pct": 1.85,
-"ever_fired": true
-},
-"Oil & Gas Refining & Marketing": {
-"consecutive_days": 0,
-"first_fired": "2026-11-12",
-"last_avg_pct": 1.72,
 "ever_fired": true
 },
 "Insurance - Reinsurance": {
