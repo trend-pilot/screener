@@ -1,5 +1,5 @@
 {
-  "data_date": "2026-12-30",
+  "data_date": "2026-12-31",
   "track": "g3+g0+g1+g2",
   "logic_version": "v6.15(v2.4)",
   "nav": 0.8032,
@@ -20,22 +20,22 @@
   ],
   "benchmarks": {
     "strat": -19.68,
-    "spy": -1.04,
-    "qqq": -4.57,
-    "tqqq": -25.3
+    "spy": -1.93,
+    "qqq": -5.29,
+    "tqqq": -26.98
   },
   "risk": {
-    "days": 159,
+    "days": 160,
     "ret": -19.68,
     "sharpe": -1.61,
-    "sortino": -0.85,
+    "sortino": -0.84,
     "vol": 20.8,
     "mdd": -25.3,
     "ret_mdd": 0.78,
     "day_hi": 3.9,
     "day_lo": -12.8,
-    "alpha_voo": -18.64,
-    "alpha_qqq": -15.11
+    "alpha_voo": -17.75,
+    "alpha_qqq": -14.39
   },
   "trades": {
     "n": 34,
@@ -843,6 +843,11 @@
       "date": "2026-12-30",
       "nav": 0.8032,
       "chg": 0.01
+    },
+    {
+      "date": "2026-12-31",
+      "nav": 0.8032,
+      "chg": 0.01
     }
   ],
   "holdings": [
@@ -855,7 +860,7 @@
       "cur": 234.69,
       "runner": false,
       "partial": null,
-      "dte": 29
+      "dte": null
     }
   ],
   "runner_stats": {
@@ -1215,23 +1220,15 @@
       "rally_low": 6882.66,
       "rally_low_date": "2026-11-20",
       "status": "ftd",
-      "rally_day": 25,
+      "rally_day": 26,
       "ftd_date": "2026-12-18",
       "ftd_day": 19,
       "ftd_gain_pct": 1.46,
       "ftd_vol_chg_pct": 50.4,
-      "age_bd": 6,
+      "age_bd": 7,
       "window": "golden",
       "late": true,
       "rally_days": [
-        {
-          "d": "2026-12-01",
-          "day": 6,
-          "chg": 0.81,
-          "vol": 5674420000,
-          "volc": -16.3,
-          "note": "상승폭·거래량 미충족"
-        },
         {
           "d": "2026-12-02",
           "day": 7,
@@ -1380,8 +1377,16 @@
           "d": "2026-12-29",
           "day": 25,
           "chg": -0.34,
-          "vol": 1845033000,
-          "volc": -52.9,
+          "vol": 4014760000,
+          "volc": 2.4,
+          "note": "하락일"
+        },
+        {
+          "d": "2026-12-30",
+          "day": 26,
+          "chg": -0.84,
+          "vol": 1974604000,
+          "volc": -50.8,
           "note": "하락일"
         }
       ],
@@ -1392,23 +1397,15 @@
       "rally_low": 22513.01,
       "rally_low_date": "2026-11-20",
       "status": "ftd",
-      "rally_day": 25,
+      "rally_day": 26,
       "ftd_date": "2026-12-18",
       "ftd_day": 19,
       "ftd_gain_pct": 1.92,
       "ftd_vol_chg_pct": 38.4,
-      "age_bd": 6,
+      "age_bd": 7,
       "window": "golden",
       "late": true,
       "rally_days": [
-        {
-          "d": "2026-12-01",
-          "day": 6,
-          "chg": 1.31,
-          "vol": 9503560000,
-          "volc": -20.4,
-          "note": "상승폭·거래량 미충족"
-        },
         {
           "d": "2026-12-02",
           "day": 7,
@@ -1557,8 +1554,16 @@
           "d": "2026-12-29",
           "day": 25,
           "chg": -0.61,
-          "vol": 6649702000,
-          "volc": -16.4,
+          "vol": 7437440000,
+          "volc": -6.5,
+          "note": "하락일"
+        },
+        {
+          "d": "2026-12-30",
+          "day": 26,
+          "chg": -0.83,
+          "vol": 7001674000,
+          "volc": -5.9,
           "note": "하락일"
         }
       ],
@@ -1569,7 +1574,7 @@
       "rally_low": 2576.3,
       "rally_low_date": "2026-12-16",
       "status": "rally",
-      "rally_day": 8,
+      "rally_day": 9,
       "ftd_date": null,
       "ftd_day": null,
       "ftd_gain_pct": null,
@@ -1646,6 +1651,14 @@
           "d": "2026-12-29",
           "day": 8,
           "chg": -0.22,
+          "vol": 4014760000,
+          "volc": 2.4,
+          "note": "하락일"
+        },
+        {
+          "d": "2026-12-30",
+          "day": 9,
+          "chg": -1.53,
           "vol": null,
           "volc": -100.0,
           "note": "하락일"
@@ -1657,19 +1670,18 @@
   },
   "market_idx": {
     "sp": {
-      "last": 7393.4,
-      "chg_pct": -0.34,
-      "w1": 0.6,
-      "m1": 1.31,
+      "last": 7331.44,
+      "chg_pct": -0.84,
+      "w1": 0.18,
+      "m1": -0.18,
       "gaps": {
-        "ma21": 1.92,
-        "ma50": -0.01,
-        "ma200": -0.07
+        "ma21": 1.07,
+        "ma50": -0.75,
+        "ma200": -0.95
       },
       "stage": 4,
       "stage_label": "하락 추세",
       "spark": [
-        7773.95,
         7818.93,
         7801.77,
         7765.36,
@@ -1728,10 +1740,11 @@
         7378.44,
         7430.93,
         7418.97,
-        7393.4
+        7393.4,
+        7331.44
       ],
-      "dd_count": 3,
-      "dd_weighted": 3.0,
+      "dd_count": 4,
+      "dd_weighted": 4.0,
       "dd_days": [
         {
           "d": "2026-11-25",
@@ -1753,11 +1766,17 @@
           "vol_chg_pct": 0.2,
           "kind": "regular",
           "w": 1.0
+        },
+        {
+          "d": "2026-12-29",
+          "drop_pct": -0.34,
+          "vol_chg_pct": 2.4,
+          "kind": "regular",
+          "w": 1.0
         }
       ],
       "dd_strip": [
         null,
-        null,
         "regular",
         null,
         null,
@@ -1780,25 +1799,25 @@
         null,
         null,
         null,
+        "regular",
         null
       ],
       "name": "S&P 500",
       "ticker": "^GSPC"
     },
     "nasdaq": {
-      "last": 24936.33,
-      "chg_pct": -0.61,
-      "w1": -0.32,
-      "m1": 3.34,
+      "last": 24729.82,
+      "chg_pct": -0.83,
+      "w1": -0.07,
+      "m1": 1.02,
       "gaps": {
-        "ma21": 2.49,
-        "ma50": 0.55,
-        "ma200": -1.62
+        "ma21": 1.59,
+        "ma50": -0.15,
+        "ma200": -2.48
       },
-      "stage": 1,
-      "stage_label": "바닥 다지기",
+      "stage": 4,
+      "stage_label": "하락 추세",
       "spark": [
-        27477.31,
         27599.79,
         27538.69,
         27193.34,
@@ -1857,10 +1876,11 @@
         25028.96,
         25187.15,
         25090.63,
-        24936.33
+        24936.33,
+        24729.82
       ],
-      "dd_count": 3,
-      "dd_weighted": 3.0,
+      "dd_count": 4,
+      "dd_weighted": 4.0,
       "dd_days": [
         {
           "d": "2026-11-25",
@@ -1877,6 +1897,13 @@
           "w": 1.0
         },
         {
+          "d": "2026-12-10",
+          "drop_pct": -3.03,
+          "vol_chg_pct": 3.7,
+          "kind": "regular",
+          "w": 1.0
+        },
+        {
           "d": "2026-12-28",
           "drop_pct": -0.38,
           "vol_chg_pct": 25.2,
@@ -1886,7 +1913,6 @@
       ],
       "dd_strip": [
         null,
-        null,
         "regular",
         null,
         null,
@@ -1897,7 +1923,7 @@
         "regular",
         null,
         null,
-        null,
+        "regular",
         null,
         null,
         null,
@@ -1909,25 +1935,25 @@
         null,
         null,
         "regular",
+        null,
         null
       ],
       "name": "NASDAQ",
       "ticker": "^IXIC"
     },
     "russell": {
-      "last": 2686.33,
-      "chg_pct": -0.22,
-      "w1": -0.35,
-      "m1": -2.33,
+      "last": 2645.17,
+      "chg_pct": -1.53,
+      "w1": -1.18,
+      "m1": -3.86,
       "gaps": {
-        "ma21": -0.39,
-        "ma50": -1.85,
-        "ma200": -4.85
+        "ma21": -1.73,
+        "ma50": -3.29,
+        "ma200": -6.33
       },
       "stage": 4,
       "stage_label": "하락 추세",
       "spark": [
-        2847.14,
         2830.3,
         2793.2,
         2794.13,
@@ -1986,10 +2012,11 @@
         2688.78,
         2701.4,
         2692.19,
-        2686.33
+        2686.33,
+        2645.17
       ],
-      "dd_count": 5,
-      "dd_weighted": 5.0,
+      "dd_count": 6,
+      "dd_weighted": 6.0,
       "dd_days": [
         {
           "d": "2026-12-07",
@@ -2025,6 +2052,13 @@
           "vol_chg_pct": 89.7,
           "kind": "regular",
           "w": 1.0
+        },
+        {
+          "d": "2026-12-29",
+          "drop_pct": -0.22,
+          "vol_chg_pct": 2.4,
+          "kind": "regular",
+          "w": 1.0
         }
       ],
       "dd_strip": [
@@ -2036,7 +2070,6 @@
         null,
         null,
         null,
-        null,
         "regular",
         null,
         null,
@@ -2051,6 +2084,7 @@
         null,
         null,
         null,
+        "regular",
         "regular",
         null
       ],
@@ -2060,46 +2094,22 @@
   },
   "alloc3l": {
     "lo": 0,
-    "hi": 10,
-    "sub2": 0,
-    "sub3": 0,
-    "sub_total": 0,
-    "lv2": 0,
-    "lv3": 0,
+    "hi": 0,
+    "sub2": 15,
+    "sub3": 20,
+    "sub_total": 35,
+    "lv2": 1,
+    "lv3": 1,
     "regime": "correction",
     "stress": true,
     "l1_lo": 0,
     "l1_hi": 10,
-    "lead_n": 12,
-    "strong_sectors": 2,
-    "strong_ind": 5,
-    "note": "L1 0~10% (스트레스 −15 반영)"
+    "lead_n": 0,
+    "strong_sectors": 0,
+    "strong_ind": 0,
+    "note": "L1 0~10% −섹터15 −테마20 (스트레스 −15 반영)"
   },
   "daily_history": [
-    {
-      "date": "2026-10-02",
-      "regime": "rally",
-      "breadth": 0.0,
-      "wdd": 7.0,
-      "alloc_lo": 5,
-      "alloc_hi": 15,
-      "stress": true,
-      "lead_n": 10,
-      "strong_sectors": 2,
-      "t": 742,
-      "ph": {
-        "4+": 8,
-        "4": 12,
-        "5+": 0,
-        "5": 13,
-        "3": 236,
-        "2": 108,
-        "1": 267,
-        "6": 98,
-        "7": 0,
-        "0": 0
-      }
-    },
     {
       "date": "2026-10-03",
       "regime": "rally",
@@ -4235,15 +4245,38 @@
         "7": 0,
         "0": 0
       }
+    },
+    {
+      "date": "2026-12-31",
+      "regime": "correction",
+      "breadth": 0.0,
+      "wdd": 6.0,
+      "alloc_lo": 0,
+      "alloc_hi": 0,
+      "stress": true,
+      "lead_n": 0,
+      "strong_sectors": 0,
+      "t": 422,
+      "ph": {
+        "4+": 0,
+        "4": 0,
+        "5+": 0,
+        "5": 0,
+        "3": 103,
+        "2": 115,
+        "1": 149,
+        "6": 55,
+        "7": 0,
+        "0": 0
+      }
     }
   ],
   "market_sent": {
     "vix": {
-      "last": 15.55,
-      "chg_pct": 0.78,
-      "ma20": 20.02,
+      "last": 16.82,
+      "chg_pct": 8.17,
+      "ma20": 19.9,
       "spark": [
-        15.01,
         15.08,
         15.41,
         14.84,
@@ -4302,7 +4335,8 @@
         15.68,
         14.82,
         15.43,
-        15.55
+        15.55,
+        16.82
       ],
       "level": "보통"
     }
@@ -5258,9 +5292,15 @@
     },
     {
       "date": "2026-12-30",
-      "spy": 0.9896,
-      "qqq": 0.9543,
-      "tqqq": 0.747
+      "spy": 0.9807,
+      "qqq": 0.9471,
+      "tqqq": 0.7302
+    },
+    {
+      "date": "2026-12-31",
+      "spy": 0.9807,
+      "qqq": 0.9471,
+      "tqqq": 0.7302
     }
   ],
   "_holdings": [
@@ -5289,10 +5329,11 @@
         234.54,
         234.54,
         234.69,
+        234.69,
         234.69
       ],
-      "px_hist_d": "2026-12-30",
-      "dte": 29
+      "px_hist_d": "2026-12-31",
+      "dte": null
     }
   ],
   "_closed": [
