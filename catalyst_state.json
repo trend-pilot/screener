@@ -1,10 +1,44 @@
 {
-"_date": "2026-12-31",
+"_date": "2027-01-01",
 "_fired_names": [
-"Insurance - Life"
+"Copper",
+"Farm Products",
+"Gambling",
+"Other Industrial Metals & Mining",
+"Other Precious Metals & Mining"
 ],
-"Insurance - Life": {
+"Copper": {
 "consecutive_days": 1,
+"first_fired": "2027-01-01",
+"last_avg_pct": 11.0,
+"ever_fired": true
+},
+"Other Precious Metals & Mining": {
+"consecutive_days": 1,
+"first_fired": "2027-01-01",
+"last_avg_pct": 2.75,
+"ever_fired": true
+},
+"Other Industrial Metals & Mining": {
+"consecutive_days": 1,
+"first_fired": "2027-01-01",
+"last_avg_pct": 1.57,
+"ever_fired": true
+},
+"Gambling": {
+"consecutive_days": 1,
+"first_fired": "2027-01-01",
+"last_avg_pct": 1.4,
+"ever_fired": true
+},
+"Farm Products": {
+"consecutive_days": 1,
+"first_fired": "2027-01-01",
+"last_avg_pct": 1.12,
+"ever_fired": true
+},
+"Insurance - Life": {
+"consecutive_days": 0,
 "first_fired": "2026-12-31",
 "last_avg_pct": 1.13,
 "ever_fired": true
@@ -79,12 +113,6 @@
 "consecutive_days": 0,
 "first_fired": "2026-12-26",
 "last_avg_pct": 1.55,
-"ever_fired": true
-},
-"Other Industrial Metals & Mining": {
-"consecutive_days": 0,
-"first_fired": "2026-12-29",
-"last_avg_pct": 1.31,
 "ever_fired": true
 },
 "Aluminum": {
@@ -363,12 +391,6 @@
 "last_avg_pct": -2.72,
 "ever_fired": true
 },
-"Other Precious Metals & Mining": {
-"consecutive_days": 0,
-"first_fired": "2026-12-10",
-"last_avg_pct": 3.63,
-"ever_fired": true
-},
 "Residential Construction": {
 "consecutive_days": 0,
 "first_fired": "2026-12-10",
@@ -427,12 +449,6 @@
 "consecutive_days": 0,
 "first_fired": "2026-12-05",
 "last_avg_pct": 1.76,
-"ever_fired": true
-},
-"Gambling": {
-"consecutive_days": 0,
-"first_fired": "2026-12-03",
-"last_avg_pct": 5.24,
 "ever_fired": true
 },
 "Household & Personal Products": {
@@ -555,12 +571,6 @@
 "last_avg_pct": 1.56,
 "ever_fired": true
 },
-"Farm Products": {
-"consecutive_days": 0,
-"first_fired": "2026-11-14",
-"last_avg_pct": 1.56,
-"ever_fired": true
-},
 "Auto Parts": {
 "consecutive_days": 0,
 "first_fired": "2026-11-14",
@@ -577,12 +587,6 @@
 "consecutive_days": 0,
 "first_fired": "2026-11-11",
 "last_avg_pct": 2.31,
-"ever_fired": true
-},
-"Copper": {
-"consecutive_days": 0,
-"first_fired": "2026-11-10",
-"last_avg_pct": 7.34,
 "ever_fired": true
 },
 "Scientific & Technical Instruments": {
