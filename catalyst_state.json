@@ -1,38 +1,71 @@
 {
-"_date": "2027-01-01",
+"_date": "2027-01-02",
 "_fired_names": [
+"Aluminum",
+"Chemicals",
 "Copper",
-"Farm Products",
-"Gambling",
+"Gold",
 "Other Industrial Metals & Mining",
-"Other Precious Metals & Mining"
+"Other Precious Metals & Mining",
+"Silver",
+"Thermal Coal"
 ],
 "Copper": {
-"consecutive_days": 1,
+"consecutive_days": 2,
 "first_fired": "2027-01-01",
-"last_avg_pct": 11.0,
+"last_avg_pct": 11.47,
 "ever_fired": true
 },
 "Other Precious Metals & Mining": {
-"consecutive_days": 1,
+"consecutive_days": 2,
 "first_fired": "2027-01-01",
-"last_avg_pct": 2.75,
+"last_avg_pct": 2.54,
+"ever_fired": true
+},
+"Thermal Coal": {
+"consecutive_days": 1,
+"first_fired": "2027-01-02",
+"last_avg_pct": 2.52,
+"ever_fired": true
+},
+"Silver": {
+"consecutive_days": 1,
+"first_fired": "2027-01-02",
+"last_avg_pct": 2.45,
 "ever_fired": true
 },
 "Other Industrial Metals & Mining": {
-"consecutive_days": 1,
+"consecutive_days": 2,
 "first_fired": "2027-01-01",
-"last_avg_pct": 1.57,
+"last_avg_pct": 1.84,
+"ever_fired": true
+},
+"Aluminum": {
+"consecutive_days": 1,
+"first_fired": "2027-01-02",
+"last_avg_pct": 1.67,
+"ever_fired": true
+},
+"Gold": {
+"consecutive_days": 1,
+"first_fired": "2027-01-02",
+"last_avg_pct": 1.46,
+"ever_fired": true
+},
+"Chemicals": {
+"consecutive_days": 1,
+"first_fired": "2027-01-02",
+"last_avg_pct": 1.36,
 "ever_fired": true
 },
 "Gambling": {
-"consecutive_days": 1,
+"consecutive_days": 0,
 "first_fired": "2027-01-01",
 "last_avg_pct": 1.4,
 "ever_fired": true
 },
 "Farm Products": {
-"consecutive_days": 1,
+"consecutive_days": 0,
 "first_fired": "2027-01-01",
 "last_avg_pct": 1.12,
 "ever_fired": true
@@ -113,12 +146,6 @@
 "consecutive_days": 0,
 "first_fired": "2026-12-26",
 "last_avg_pct": 1.55,
-"ever_fired": true
-},
-"Aluminum": {
-"consecutive_days": 0,
-"first_fired": "2026-12-29",
-"last_avg_pct": 1.2,
 "ever_fired": true
 },
 "Utilities - Renewable": {
@@ -205,12 +232,6 @@
 "last_avg_pct": 2.71,
 "ever_fired": true
 },
-"Chemicals": {
-"consecutive_days": 0,
-"first_fired": "2026-12-22",
-"last_avg_pct": 2.66,
-"ever_fired": true
-},
 "Coking Coal": {
 "consecutive_days": 0,
 "first_fired": "2026-12-20",
@@ -239,12 +260,6 @@
 "consecutive_days": 0,
 "first_fired": "2026-12-19",
 "last_avg_pct": 3.35,
-"ever_fired": true
-},
-"Thermal Coal": {
-"consecutive_days": 0,
-"first_fired": "2026-12-21",
-"last_avg_pct": 3.07,
 "ever_fired": true
 },
 "Pollution & Treatment Controls": {
@@ -335,18 +350,6 @@
 "consecutive_days": 0,
 "first_fired": "2026-12-12",
 "last_avg_pct": 1.6,
-"ever_fired": true
-},
-"Silver": {
-"consecutive_days": 0,
-"first_fired": "2026-12-15",
-"last_avg_pct": 1.13,
-"ever_fired": true
-},
-"Gold": {
-"consecutive_days": 0,
-"first_fired": "2026-12-15",
-"last_avg_pct": 1.05,
 "ever_fired": true
 },
 "Engineering & Construction": {
